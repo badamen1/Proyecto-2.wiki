@@ -10,11 +10,9 @@ Como solución, se propone el desarrollo de dos asistentes virtuales basados en 
 
 ## Personas y roles del proyecto
 
-En esta sección se listan los integrantes del equipo de trabajo, indicando su información básica y el rol que desempeñan dentro del proyecto.
-
 | Nombre del integrante | Correo institucional | Foto | Rol en el proyecto |
 |----------------------|---------------------|------|-------------------|
-|Jesús David Gómez Ávila|jdgomeza3@eafit.edu.co                     |      |                   |
+|Jesús David Gómez Ávila|jdgomeza3@eafit.edu.co|      |                   |
 |                      |                     |      |                   |
 
 ---
