@@ -2,10 +2,9 @@
 
 ## Descripción del problema y su solución software
 
-Breve descripción del problema que se pretende resolver, acorde a los retos planteados durante la clase.  
-En este apartado se debe explicar la necesidad identificada, el contexto en el que surge el problema y las consecuencias de no contar con una solución adecuada.
+El Laboratorio Clínico Bioanálisis presenta una alta cantidad de consultas relacionadas con la preparación previa a los exámenes clínicos y con la interpretación de los resultados entregados a los pacientes. Esta situación genera reprocesos, repetición de pruebas por preparación incorrecta, aumento en la carga operativa del personal y una experiencia limitada para los pacientes fuera del horario de atención.
 
-Adicionalmente, se presenta un resumen del software propuesto, describiendo de manera general cómo este sistema aporta una solución al problema detectado, qué tipo de tecnología utiliza y cuál es su valor principal para los usuarios.
+Como solución, se propone el desarrollo de dos asistentes virtuales basados en Inteligencia Artificial integrados al sitio web del laboratorio. El primero permitirá a los pacientes conocer de forma inmediata y personalizada cómo prepararse para sus exámenes clínicos, sin necesidad de autenticación. El segundo asistente estará orientado a la explicación de resultados y recomendaciones generales de bienestar para pacientes autenticados. Estas soluciones buscan mejorar la experiencia del paciente, reducir errores de preparación, optimizar el uso de recursos internos y diferenciar al laboratorio frente a la competencia
 
 ---
 
