@@ -14,7 +14,7 @@ En esta sección se listan los integrantes del equipo de trabajo, indicando su i
 
 | Nombre del integrante | Correo institucional | Foto | Rol en el proyecto |
 |----------------------|---------------------|------|-------------------|
-|                      |                     |      |                   |
+|Jesús David Gómez Ávila|jdgomeza3@eafit.edu.co                     |      |                   |
 |                      |                     |      |                   |
 
 ---
