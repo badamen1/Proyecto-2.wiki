@@ -131,7 +131,7 @@ Cada historia de usuario debe incluir obligatoriamente:
 
 Esta información debe reflejar la planificación real del Sprint y estar alineada con el Backlog del producto.
 
-## Diseño de la Arquitectura
+# Diseño de la Arquitectura
 
 ### Alcance
 
@@ -220,7 +220,7 @@ Este diseño se justifica por:
 
 ---
 
-## Diseño de Interfaces
+# Diseño de Interfaces
 
 ### Prototipo
 
