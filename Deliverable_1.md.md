@@ -69,22 +69,109 @@ En este apartado se listan y definen los conceptos, términos o expresiones téc
 
 ## Requisitos funcionales
 
-Para la identificación de los requisitos funcionales se deben utilizar **técnicas de Elicitación de Requerimientos**, tales como:
+Identificación y Elicitación de Requisitos Funcionales
 
-- Entrevistas  
-- Encuestas  
-- Lluvia de ideas  
-- Observación  
-- Análisis de documentos  
+Para la identificación de los requisitos funcionales del sistema se aplicaron técnicas de Elicitación de Requerimientos, con el fin de comprender el contexto operativo de un laboratorio clínico y definir las funcionalidades necesarias para mejorar la entrega y consulta de resultados clínicos mediante una plataforma digital.
 
-Es obligatorio documentar todo el proceso, indicando:
+El proceso se llevó a cabo principalmente a través de trabajo colaborativo entre nosotros, basándose en el conocimiento previo del dominio del problema.
 
-- Técnicas utilizadas  
-- Personas que participaron  
-- Fecha de realización  
-- Evidencias del proceso (capturas, actas, formularios, etc.)
+Técnicas de Elicitación Utilizadas
+1. Lluvia de ideas
 
-Los requisitos funcionales deben describir claramente qué acciones debe permitir el sistema y cómo debe comportarse ante determinadas situaciones.
+Se realizaron sesiones de lluvia de ideas entre los dos integrantes del equipo de desarrollo, tanto de forma presencial como virtual.
+Durante estas sesiones se discutieron:
+
+Los procesos actuales del laboratorio clínico.
+
+Las limitaciones del modelo tradicional de entrega de resultados.
+
+Las oportunidades de digitalización, especialmente en la consulta y experiencia remota de la entrega resultados por parte de los pacientes.
+
+Estas sesiones permitieron identificar las funcionalidades principales del sistema y estructurarlas posteriormente en épicas e historias de usuario.
+
+2. Análisis del dominio del problema (experiencia previa)
+
+Uno de los integrantes del equipo cuenta con experiencia previa en el entorno de un laboratorio clínico, lo que permitió describir y explicar al otro integrante:
+
+El flujo actual de atención a pacientes.
+
+El proceso de registro y manejo de órdenes médicas.
+
+La forma en que se generan, almacenan y entregan los resultados clínicos.
+
+Las dificultades actuales en la entrega física o manual de resultados.
+
+Este conocimiento fue clave para identificar la oportunidad de ofrecer una solución de digitalización, enfocada en mejorar la accesibilidad, seguridad, eficiencia y experiencia en la entrega de resultados a los pacientes.
+
+3. Reuniones de validación internas
+
+Se realizaron reuniones internas entre los dos integrantes del equipo para validar las ideas propuestas, depurar requisitos y definir el alcance del sistema.
+Estas reuniones permitieron priorizar las funcionalidades más relevantes para una primera versión del producto, enfocándose en el valor que aporta la digitalización del proceso de entrega de resultados.
+
+Personas que Participaron
+
+En el proceso de elicitación de requisitos participaron únicamente:
+
+Los dos integrantes del equipo de desarrollo del proyecto.
+
+Uno de los integrantes aportó conocimiento del contexto real de funcionamiento de un laboratorio clínico, mientras que el otro contribuyó desde el análisis técnico y estructuración del sistema.
+
+Fechas de Realización
+
+El proceso de elicitación de requisitos se llevó a cabo durante la semana posterior a haber elegido este proyecto.
+
+Evidencias del Proceso
+
+Como evidencia del proceso de elicitación de requisitos se cuenta con:
+
+Backlog del producto con épicas e historias de usuario.
+
+Diagramas y representaciones visuales como el User Story Mapping, donde se organiza el flujo funcional del sistema.
+
+Reuniones con el Product Owner y con el equipo de desarrollo
+
+# Definición de los Requisitos Funcionales
+RF-01. Navegación y contacto global
+El sistema debe permitir la navegación fluida entre todas sus vistas y mostrar de forma persistente opciones de contacto, incluyendo un botón de WhatsApp con mensaje predefinido y un mapa de Google Maps con la ubicación del laboratorio en el footer.
+
+RF-02. Gestión y exploración de servicios clínicos
+El sistema debe mostrar el catálogo completo de servicios clínicos ofrecidos y permitir su exploración mediante filtros por tipo de muestra y rama clínica, facilitando la búsqueda de exámenes por parte del paciente.
+
+RF-03. Guía y redirección para agendamiento
+El sistema debe guiar al usuario mediante un flujo paso a paso para el agendamiento de citas y permitir la redirección a un sistema externo (Calendly) para completar el proceso de reserva.
+
+RF-04. Autenticación y roles de usuario
+El sistema debe permitir el acceso mediante usuario y contraseña para pacientes y personal del laboratorio, diferenciando permisos y funcionalidades según el rol autenticado.
+
+RF-05. Registro y administración de pacientes
+El sistema debe permitir al personal del laboratorio registrar pacientes con información clínica básica, gestionar órdenes médicas asociadas y asignar uno o varios exámenes a cada orden.
+
+RF-06. Historial clínico del paciente
+El sistema debe almacenar y mantener el historial clínico de exámenes del paciente, garantizando su consulta organizada y cronológica.
+
+RF-07. Ingreso y publicación de resultados
+El sistema debe permitir al personal del laboratorio ingresar resultados de exámenes clínicos y publicarlos de forma segura para su consulta por parte del paciente.
+
+RF-08. Consulta, descarga y generación de resultados
+El sistema debe permitir al paciente consultar resultados específicos, descargarlos y generar un archivo PDF con sus resultados clínicos.
+
+RF-09. Notificación de disponibilidad de resultados
+El sistema debe notificar automáticamente al paciente cuando sus resultados clínicos estén disponibles para consulta.
+
+RF-10. Chat omnipresente y asistido
+El sistema debe ofrecer un widget de chat accesible desde cualquier página, capaz de mantener el contexto de la conversación durante la sesión.
+
+RF-11. Comprensión de lenguaje natural y documentos
+El sistema debe permitir al paciente escribir solicitudes de exámenes en lenguaje natural, adjuntar órdenes médicas en formato PDF y reconocer exámenes incluso con variaciones ortográficas o sinónimos.
+
+RF-12. Manejo de ambigüedad y atención humana
+Cuando el sistema no identifique un examen solicitado, debe sugerir exámenes similares o facilitar la opción de contacto con un humano vía WhatsApp.
+
+RF-13. Explicación de resultados en lenguaje no técnico
+El sistema debe explicar los parámetros de los resultados clínicos en un lenguaje comprensible para pacientes no especializados.
+
+RF-14. Recomendaciones de bienestar personalizadas
+El sistema debe generar recomendaciones generales de bienestar basadas en los resultados, personalizadas según valores fuera de rango, sin incluir diagnósticos ni tratamientos médicos.
 
 ---
 
