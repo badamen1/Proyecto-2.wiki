@@ -12,9 +12,7 @@ Como solución, se propone el desarrollo de dos asistentes virtuales basados en 
 
 | Nombre del integrante | Correo institucional | Foto | Rol en el proyecto |
 |----------------------|---------------------|------|-------------------|
-|Jesús David Gómez Ávila|jdgomeza3@eafit.edu.co| 
-![Foto Hoja de vida](https://github.com/user-attachments/assets/2470a287-a872-44b7-ad26-e7d490160c7a)
-     |                   |
+|Jesús David Gómez Ávila|jdgomeza3@eafit.edu.co|![Foto Hoja de vida](https://github.com/user-attachments/assets/2470a287-a872-44b7-ad26-e7d490160c7a)|Frontend developer/Tester|
 |                      |                     |      |                   |
 
 ---
