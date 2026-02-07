@@ -19,11 +19,15 @@ Como solución, se propone el desarrollo de dos asistentes virtuales basados en 
 
 ## Público objetivo y contexto
 
-Aquí se describen los diferentes tipos de usuarios que interactuarán con el sistema, detallando sus características principales, necesidades, nivel de conocimiento tecnológico y expectativas frente al software.
+La Aplicación Web del Laboratorio Clínico es el sistema central que recibe, procesa y distribuye la información relacionada con pacientes, muestras y resultados de exámenes.
+<img width="1042" height="537" alt="image" src="https://github.com/user-attachments/assets/99ca0056-5abb-4a4c-8bb6-034709954ebe" />
+Link: https://miro.com/app/board/uXjVGElbzGU=/ 
 
-También se deben mencionar los sistemas de **software** y **hardware** que interactúan con la solución, como navegadores web, dispositivos móviles, servidores, bases de datos u otros sistemas externos.
+El auxiliar de enfermería interactúa con la aplicación registrando la toma de muestras. Esta información es enviada al sistema para dejar constancia de que la muestra fue recolectada correctamente, permitiendo su posterior procesamiento y seguimiento dentro del laboratorio.
 
-**Recomendación:** incluir un **diagrama de contexto** que muestre la relación entre el sistema, los usuarios y los sistemas externos.
+El bacteriólogo se comunica con la aplicación ingresando los resultados de los exámenes clínicos. Estos resultados son cargados al sistema una vez finalizados los análisis de laboratorio, quedando almacenados y disponibles para su consulta.
+
+El paciente interactúa con la aplicación web para consultar sus resultados clínicos y realizar el agendamiento de citas. Una vez los resultados han sido ingresados y validados por el bacteriólogo, la aplicación genera y envía el informe de resultados al paciente, permitiéndole acceder a su información de manera segura.
 
 ---
 
