@@ -12,7 +12,9 @@ Como solución, se propone el desarrollo de dos asistentes virtuales basados en 
 
 | Nombre del integrante | Correo institucional | Foto | Rol en el proyecto |
 |----------------------|---------------------|------|-------------------|
-|Jesús David Gómez Ávila|jdgomeza3@eafit.edu.co|      |                   |
+|Jesús David Gómez Ávila|jdgomeza3@eafit.edu.co| 
+![Foto Hoja de vida](https://github.com/user-attachments/assets/2470a287-a872-44b7-ad26-e7d490160c7a)
+     |                   |
 |                      |                     |      |                   |
 
 ---
@@ -21,7 +23,7 @@ Como solución, se propone el desarrollo de dos asistentes virtuales basados en 
 
 La Aplicación Web del Laboratorio Clínico es el sistema central que recibe, procesa y distribuye la información relacionada con pacientes, muestras y resultados de exámenes.
 <img width="1042" height="537" alt="image" src="https://github.com/user-attachments/assets/99ca0056-5abb-4a4c-8bb6-034709954ebe" />
-Link: https://miro.com/app/board/uXjVGElbzGU=/ 
+Link diagrama: https://miro.com/app/board/uXjVGElbzGU=/ 
 
 El auxiliar de enfermería interactúa con la aplicación registrando la toma de muestras. Esta información es enviada al sistema para dejar constancia de que la muestra fue recolectada correctamente, permitiendo su posterior procesamiento y seguimiento dentro del laboratorio.
 
