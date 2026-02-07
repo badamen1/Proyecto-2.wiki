@@ -13,9 +13,9 @@ Como solución, se propone el desarrollo de dos asistentes virtuales basados en 
 | Nombre del integrante | Correo institucional | Foto | Rol en el proyecto |
 |----------------------|---------------------|------|-------------------|
 |Jesús David Gómez Ávila|jdgomeza3@eafit.edu.co|      |                   |
-|                      |                     |      |                   |
+|Bayron David Mena Rodriguez|bdmenar@eafit.edu.co|      |                   |
 
----
+
 
 ## Público objetivo y contexto
 
