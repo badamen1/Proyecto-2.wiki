@@ -2,9 +2,19 @@
 
 ## Descripción del problema y su solución software
 
-El Laboratorio Clínico Bioanálisis presenta una alta cantidad de consultas relacionadas con la preparación previa a los exámenes clínicos y con la interpretación de los resultados entregados a los pacientes. Esta situación genera reprocesos, repetición de pruebas por preparación incorrecta, aumento en la carga operativa del personal y una experiencia limitada para los pacientes fuera del horario de atención.
+Los laboratorios clínicos tienen un rol crucial en la asistencia al diagnóstico médico, ya que realizan pruebas clínicas y proporcionan los resultados a los pacientes de manera oportuna. No obstante, en numerosos laboratorios pequeños y medianos, los procedimientos de gestión de pacientes, recolección de muestras, registro de resultados y emisión de informes se efectúan por partes, utilizando herramientas manuales o sistemas con poca integración.
 
-Como solución, se propone el desarrollo de dos asistentes virtuales basados en Inteligencia Artificial integrados al sitio web del laboratorio. El primero permitirá a los pacientes conocer de forma inmediata y personalizada cómo prepararse para sus exámenes clínicos, sin necesidad de autenticación. El segundo asistente estará orientado a la explicación de resultados y recomendaciones generales de bienestar para pacientes autenticados. Estas soluciones buscan mejorar la experiencia del paciente, reducir errores de preparación, optimizar el uso de recursos internos y diferenciar al laboratorio frente a la competencia
+Actualmente, el laboratorio clínico tiene problemas para centralizar los datos de los pacientes, sus pruebas y resultados. Esto causa que se retrase la consulta de los resultados, que se dependa del contacto presencial o telefónico y que la experiencia del paciente sea restringida. Además, el control del historial clínico, la programación eficaz de citas y la comunicación precisa entre los pacientes y el personal del laboratorio resultan difíciles debido a la falta de una plataforma digital unificada.
+
+Para abordar este problema, se sugiere crear una aplicación web para la gestión integral de un laboratorio clínico, diseñada como un producto mínimo viable (MVP). Esta solución de software posibilitará la centralización de los procesos fundamentales del laboratorio, mejorando el funcionamiento interno y la experiencia del paciente.
+
+La aplicación web permitirá:
+- Registrar y administrar pacientes, órdenes médicas y exámenes clínicos desde una única plataforma.
+- Gestionar la toma de muestras y el ingreso de resultados por parte del personal del laboratorio.
+- Publicar los resultados clínicos de forma segura para su consulta por parte del paciente.
+- Permitir al paciente consultar, descargar y generar informes en formato digital.
+- Facilitar el agendamiento de citas mediante flujos guiados y redirección a sistemas externos.
+- Integrar un chat asistido que ayude a los pacientes a comprender los servicios ofrecidos y la preparación para sus exámenes.
 
 ---
 
