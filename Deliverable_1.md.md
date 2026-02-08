@@ -198,9 +198,9 @@ Por cada aplicación se debe especificar:
 
 ## Story Mapping
 
-Se realiza el **User Story Mapping** del sistema, identificando actividades, tareas y flujos principales del usuario.
+<img width="1520" height="855" alt="image" src="https://github.com/user-attachments/assets/4a478b44-2e5d-4975-8bba-4a75379114e5" />
 
-El Story Mapping puede elaborarse en herramientas externas como **Canva** o **Miro**, y se debe incluir el enlace correspondiente en esta sección.
+Link del User Story mapping https://miro.com/app/board/uXjVGEfmHyg=/
 
 ---
 
