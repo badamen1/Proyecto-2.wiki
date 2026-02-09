@@ -367,6 +367,7 @@ Este diseño se justifica por:
 
 ### Prototipo
 
+https://github.com/user-attachments/assets/d04bf152-7147-42d5-b70a-87fc19c28815
 
 Link mockup: https://www.figma.com/make/vVRfRKxZmI38UhP0D0N1Xa/Sin-t%C3%ADtulo?fullscreen=1&t=5SWpPrwBX86t6rja-1
 
