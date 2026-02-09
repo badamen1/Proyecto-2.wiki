@@ -183,153 +183,96 @@ El sistema está diseñado para operar en un entorno de laboratorio clínico de 
 
 ### Modelado del Dominio
 
-El dominio del sistema está compuesto por las siguientes entidades principales:
+## Entidades del Sistema
 
-## Paciente
+### 🧑‍⚕️ Paciente
 
-El paciente es la persona que se realiza los exámenes clínicos en el laboratorio.
+| Campo | Descripción |
+|------|-------------|
+| **Descripción** | Persona que se realiza los exámenes clínicos en el laboratorio. |
+| **Responsabilidades** | Consultar y descargar resultados.<br>Asociarse a órdenes médicas.<br>Mantener historial clínico. |
+| **Atributos clave** | ID paciente<br>Nombre completo<br>Documento de identidad<br>Fecha de nacimiento<br>Datos de contacto<br>Usuario del sistema |
 
-**Responsabilidades:**
-- Consultar y descargar resultados
-- Asociar a órdenes médicas
-- Mantener historial clínico
+---
 
-**Atributos clave:**
-- ID paciente
-- Nombre completo
-- Documento de identidad
-- Fecha de nacimiento
-- Datos de contacto
-- Usuario del sistema
+### 🧑‍🔬 Personal del Laboratorio
 
-## Personal del Laboratorio
+| Campo | Descripción |
+|------|-------------|
+| **Descripción** | Usuario interno del sistema encargado de las operaciones clínicas. |
+| **Tipos** | Auxiliar de enfermería<br>Bacteriólogo |
+| **Responsabilidades** | Registrar toma de muestras.<br>Ingresar y validar resultados.<br>Gestionar pacientes y órdenes médicas. |
+| **Atributos clave** | ID personal<br>Nombre<br>Rol<br>Usuario del sistema |
 
-Usuario interno del sistema que realiza operación clínica.
+---
 
-**Tipos:**
-- Auxiliar de enfermería
-- Bacteriólogo
+### 🏢 Empresa Remitente
 
-**Responsabilidades:**
-- Registrar toma de muestras
-- Ingresar y validar resultados
-- Gestionar pacientes y órdenes
+| Campo | Descripción |
+|------|-------------|
+| **Descripción** | Entidades externas (laboratorios o instituciones médicas) que envían órdenes médicas al laboratorio. |
+| **Responsabilidades** | Consultar el estado de las órdenes remitidas.<br>Descargar resultados asociados. |
+| **Atributos clave** | ID empresa<br>Nombre<br>NIT<br>Usuario del sistema |
 
-**Atributos clave:**
-- ID personal
-- Nombre
-- Rol
-- Usuario del sistema
+---
 
-## Empresa Remitente
+### 📄 Orden Médica
 
-Entidades externas (otro laboratorio o institución médica) que envían órdenes médicas hacia el laboratorio.
+| Campo | Descripción |
+|------|-------------|
+| **Descripción** | Documento que agrupa uno o varios exámenes solicitados para un paciente. |
+| **Responsabilidades** | Asociar paciente con exámenes.<br>Servir como base para los resultados clínicos. |
+| **Atributos clave** | ID orden<br>Fecha de emisión<br>Estado<br>Paciente asociado<br>Empresa remitente (opcional) |
 
-**Responsabilidades:**
-- Consultar estado de órdenes remitidas
-- Descargar resultados de los asociados
+---
 
-**Atributos clave:**
-- ID empresa
-- Nombre
-- NIT
-- Usuario del sistema
+### 🧪 Examen Clínico
 
-## Orden Médica
+| Campo | Descripción |
+|------|-------------|
+| **Descripción** | Representa un tipo de prueba diagnóstica ofrecida por el laboratorio. |
+| **Responsabilidades** | Definir el tipo de muestra.<br>Definir el tipo de resultado (cualitativo o cuantitativo). |
+| **Atributos clave** | ID examen<br>Nombre<br>Tipo de muestra<br>Tipo de examen<br>Unidades de medida |
 
-Documento que une uno o varios exámenes solicitados para un paciente.
+---
 
-**Responsabilidades:**
-- Asociar paciente con exámenes
-- Servir como base para resultados clínicos
+### 📊 Resultado Clínico
 
-**Atributos clave:**
-- ID orden
-- Fecha de emisión
-- Estado
-- Paciente asociado
-- Empresa remitente (opcional)
+| Campo | Descripción |
+|------|-------------|
+| **Descripción** | Información generada tras el análisis de una muestra clínica. |
+| **Responsabilidades** | Almacenar resultados por examen.<br>Asociarse a una orden médica. |
+| **Atributos clave** | ID resultado<br>Valor del resultado<br>Observaciones<br>Fecha de validación<br>Examen asociado |
 
-## Examen Clínico
+---
 
-Representa un tipo de prueba ofrecida por el laboratorio.
+### 📅 Cita
 
-**Responsabilidades:**
-- Definir tipo de muestra
-- Definir tipo de resultado (cualitativo / cuantitativo)
+| Campo | Descripción |
+|------|-------------|
+| **Descripción** | Representa el agendamiento para la toma de muestras del paciente. |
+| **Responsabilidades** | Registrar fecha y hora de atención.<br>Asociarse a un paciente. |
+| **Atributos clave** | ID cita<br>Fecha<br>Hora<br>Estado<br>Paciente asociado |
 
-**Atributos clave:**
-- ID examen
-- Nombre
-- Tipo de muestra
-- Tipo de examen
-- Unidades de medida
+---
 
-## Resultado Clínico
+### 📦 Inventario
 
-Información generada tras el análisis de una muestra.
+| Campo | Descripción |
+|------|-------------|
+| **Descripción** | Representa los reactivos e insumos utilizados en el laboratorio. |
+| **Responsabilidades** | Controlar la disponibilidad de insumos.<br>Generar alertas por niveles mínimos. |
+| **Atributos clave** | ID insumo<br>Nombre<br>Cantidad disponible<br>Unidad de medida<br>Nivel mínimo |
 
-**Responsabilidades:**
-- Almacenar resultados por examen
-- Asociarse a una orden médica
+---
 
-**Atributos clave:**
-- ID resultado
-- Valor del resultado
-- Observaciones
-- Fecha de validación
-- Examen asociado
+### 🔄 Movimiento de Inventario
 
-## Cita
-
-Representa el agendamiento para la toma de muestras.
-
-**Responsabilidades:**
-- Registrar fecha y hora de atención
-- Asociarse a un paciente
-
-**Atributos clave:**
-- ID cita
-- Fecha
-- Hora
-- Estado
-- Paciente asociado
-
-## Inventario
-
-Representa los reactivos e insumos del laboratorio.
-
-**Responsabilidades:**
-- Controlar disponibilidad
-- Generar alertas por mínimos
-
-**Atributos clave:**
-- ID insumo
-- Nombre
-- Cantidad disponible
-- Unidad de medida
-- Nivel mínimo
-
-## Movimiento de Inventario
-
-Registro histórico de entradas y salidas de inventario.
-
-**Responsabilidades:**
-- Registrar reposiciones y consumos
-
-**Atributos clave:**
-- ID movimiento
-- Tipo (entrada/salida)
-- Cantidad
-- Fecha
-- Insumo asociado
-
-Estas entidades se relacionan entre sí para permitir la trazabilidad completa del proceso clínico, desde la toma de la muestra hasta la entrega de resultados.
-
-Se utilizarán diagramas como:
-- Diagrama entidad-relación (ER).
-- Diagrama de clases.
-- Diagrama de contexto acotado.
+| Campo | Descripción |
+|------|-------------|
+| **Descripción** | Registro histórico de entradas y salidas de insumos del inventario. |
+| **Responsabilidades** | Registrar reposiciones y consumos de insumos. |
+| **Atributos clave** | ID movimiento<br>Tipo (entrada / salida)<br>Cantidad<br>Fecha<br>Insumo asociado |
 
 ---
 
