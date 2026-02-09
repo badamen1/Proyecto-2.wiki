@@ -20,10 +20,10 @@ La aplicación web permitirá:
 
 ## Personas y roles del proyecto
 
-| Nombre del integrante | Correo institucional | Foto | Rol en el proyecto |
-|----------------------|---------------------|------|-------------------|
-|Jesús David Gómez Ávila|jdgomeza3@eafit.edu.co|![Foto de perfil](https://github.com/user-attachments/assets/17b6de48-8d05-4769-872a-e7b33ac0be46)|Frontend developer/Tester|
-|Bayron David Mena Rodriguez|bdmenar@eafit.edu.co|      |Backend/Scrum
+| Nombre del integrante | Correo institucional | Rol en el proyecto |
+|----------------------|---------------------|-------------------|
+|Jesús David Gómez Ávila|jdgomeza3@eafit.edu.co|Frontend developer/Tester|
+|Bayron David Mena Rodriguez|bdmenar@eafit.edu.co  |Backend/Scrum
 
 ---
 
