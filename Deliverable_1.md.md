@@ -86,8 +86,10 @@ En este apartado se listan y definen los conceptos, términos o expresiones téc
 | RF-10  | Chat omnipresente y asistido                     | El sistema debe ofrecer un widget de chat accesible desde cualquier página, capaz de mantener el contexto de la conversación durante la sesión. |
 | RF-11  | Comprensión de lenguaje natural y documentos     | El sistema debe permitir al paciente escribir solicitudes de exámenes en lenguaje natural, adjuntar órdenes médicas en formato PDF y reconocer exámenes incluso con variaciones ortográficas o sinónimos. |
 | RF-12  | Manejo de ambigüedad y atención humana           | Cuando el sistema no identifique un examen solicitado, el sistema debe sugerir exámenes similares o facilitar la opción de contacto con un humano vía WhatsApp. |
-| RF-13  | Explicación de resultados en lenguaje no técnico | El sistema debe explicar los parámetros de los resultados clínicos en un lenguaje comprensible para pacientes no especializados. |
-| RF-14  | Recomendaciones de bienestar personalizadas      | El sistema debe generar recomendaciones generales de bienestar basadas en los resultados, personalizadas según valores fuera de rango, sin incluir diagnósticos ni tratamientos médicos. |
+|RF-13|Administración básica de inventario|El sistema debe permitir registrar y administrar el inventario de reactivos e insumos del laboratorio, incluyendo cantidades disponibles y unidades de medida.|
+|RF 14|Registro de movimientos de inventario|El sistema debe permitir registrar entradas y salidas de inventario asociadas a reposiciones y consumos diarios o por jornada.|
+|RF 15|Acceso de empresas remitentes|El sistema debe permitir a empresas remitentes acceder mediante credenciales propias para consultar el estado y descargar resultados de las órdenes médicas que hayan enviado al laboratorio.|
+
 
 ---
 
