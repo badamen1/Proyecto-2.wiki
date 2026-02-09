@@ -374,12 +374,6 @@ Link mockup: https://www.figma.com/make/vVRfRKxZmI38UhP0D0N1Xa/Sin-t%C3%ADtulo?f
 ---
 
 ### Prueba de Prototipo
+https://github.com/user-attachments/assets/c9e7ee7b-44c3-459c-a278-6ed8f1e2f847
 
-Se realizará una sesión de pruebas iniciales utilizando el prototipo, en la cual se evaluarán casos de uso básicos como:
-- Navegación entre secciones.
-- Consulta de servicios.
-- Acceso a resultados clínicos.
-- Agendamiento de citas.
-
-Durante esta sesión se documentará la retroalimentación del usuario y se registrará si el diseño propuesto es aceptado para continuar con la fase de desarrollo.
 
