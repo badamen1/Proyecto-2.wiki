@@ -45,13 +45,7 @@ El paciente interactúa con la aplicación web para consultar sus resultados cl�
 
 ## Descripción del proceso de interacción
 
-Se presenta una descripción clara de cómo **cada tipo de usuario** interactúa con el sistema.  
-Esta descripción puede realizarse de forma:
-
-- Textual, explicando paso a paso las acciones del usuario, o  
-- Mediante un **diagrama de flujo**, que represente gráficamente la interacción.
-
-Debe quedar claro qué acciones puede realizar cada usuario y cómo el sistema responde ante ellas.
+<img width="839" height="733" alt="image" src="https://github.com/user-attachments/assets/6a9a4820-479f-4367-b6f1-4adaafd9d74a" />
 
 ---
 
