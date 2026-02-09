@@ -100,6 +100,8 @@ En este apartado se listan y definen los conceptos, términos o expresiones téc
 | **CENTROLAB** | Plataforma integrada a un hospital, donde se mezclan servicios clínicos generales con los del laboratorio. Esta integración genera una sobrecarga de información y dificulta que el usuario se enfoque exclusivamente en los servicios de laboratorio clínico. |
 
 El análisis de las aplicaciones existentes evidencia que, aunque estas plataformas ofrecen servicios funcionales y consolidados, presentan limitaciones en términos de accesibilidad, enfoque y acompañamiento al paciente. En cambio, la aplicación web propuesta busca diferenciarse al ofrecer una experiencia más clara y centrada en el paciente, integrando orientación inteligente, comunicación accesible y una estructura enfocada exclusivamente en los procesos del laboratorio clínico.
+
+
 ---
 
 # Sección 3. User Story Mapping y Backlog del Producto
