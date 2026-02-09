@@ -102,11 +102,11 @@ Por cada aplicación se debe especificar:
 - Breve descripción  
 - Factor diferenciador frente a la solución propuesta
 
-| Aplicación | Empresa | Costo | Diferenciador |
+| Aplicación | Diferenciador |
 |-----------|---------|-------|---------------|
-|           |         |       |               |
-|           |         |       |               |
-|           |         |       |               |
+|BIOFERENCIA|                   |
+|SYNLAB|                     |
+|CENTROLAB                  |
 
 ---
 
