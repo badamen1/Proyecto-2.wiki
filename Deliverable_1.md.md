@@ -78,47 +78,22 @@ En este apartado se listan y definen los conceptos, términos o expresiones téc
 # Sección 2. Determinación de necesidades
 
 ## Requisitos funcionales
-RF-01. Navegación y contacto global
-El sistema debe permitir la navegación fluida entre todas sus vistas y mostrar de forma persistente opciones de contacto, incluyendo un botón de WhatsApp con mensaje predefinido y un mapa de Google Maps con la ubicación del laboratorio en el footer.
-
-RF-02. Gestión y exploración de servicios clínicos
-El sistema debe mostrar el catálogo completo de servicios clínicos ofrecidos y permitir su exploración mediante filtros por tipo de muestra y rama clínica, facilitando la búsqueda de exámenes por parte del paciente.
-
-RF-03. Guía y redirección para agendamiento
-El sistema debe guiar al usuario mediante un flujo paso a paso para el agendamiento de citas y permitir la redirección a un sistema externo (Calendly) para completar el proceso de reserva.
-
-RF-04. Autenticación y roles de usuario
-El sistema debe permitir el acceso mediante usuario y contraseña para pacientes y personal del laboratorio, diferenciando permisos y funcionalidades según el rol autenticado.
-
-RF-05. Registro y administración de pacientes
-El sistema debe permitir al personal del laboratorio registrar pacientes con información clínica básica, gestionar órdenes médicas asociadas y asignar uno o varios exámenes a cada orden.
-
-RF-06. Historial clínico del paciente
-El sistema debe almacenar y mantener el historial clínico de exámenes del paciente, garantizando su consulta organizada y cronológica.
-
-RF-07. Ingreso y publicación de resultados
-El sistema debe permitir al personal del laboratorio ingresar resultados de exámenes clínicos y publicarlos de forma segura para su consulta por parte del paciente.
-
-RF-08. Consulta, descarga y generación de resultados
-El sistema debe permitir al paciente consultar resultados específicos, descargarlos y generar un archivo PDF con sus resultados clínicos.
-
-RF-09. Notificación de disponibilidad de resultados
-El sistema debe notificar automáticamente al paciente cuando sus resultados clínicos estén disponibles para consulta.
-
-RF-10. Chat omnipresente y asistido
-El sistema debe ofrecer un widget de chat accesible desde cualquier página, capaz de mantener el contexto de la conversación durante la sesión.
-
-RF-11. Comprensión de lenguaje natural y documentos
-El sistema debe permitir al paciente escribir solicitudes de exámenes en lenguaje natural, adjuntar órdenes médicas en formato PDF y reconocer exámenes incluso con variaciones ortográficas o sinónimos.
-
-RF-12. Manejo de ambigüedad y atención humana
-Cuando el sistema no identifique un examen solicitado, debe sugerir exámenes similares o facilitar la opción de contacto con un humano vía WhatsApp.
-
-RF-13. Explicación de resultados en lenguaje no técnico
-El sistema debe explicar los parámetros de los resultados clínicos en un lenguaje comprensible para pacientes no especializados.
-
-RF-14. Recomendaciones de bienestar personalizadas
-El sistema debe generar recomendaciones generales de bienestar basadas en los resultados, personalizadas según valores fuera de rango, sin incluir diagnósticos ni tratamientos médicos.
+| ID     | Nombre del Requisito                              | Descripción |
+|--------|--------------------------------------------------|-------------|
+| RF-01  | Navegación y contacto global                     | El sistema debe permitir la navegación fluida entre todas sus vistas y mostrar de forma persistente opciones de contacto, incluyendo un botón de WhatsApp con mensaje predefinido y un mapa de Google Maps con la ubicación del laboratorio en el footer. |
+| RF-02  | Gestión y exploración de servicios clínicos      | El sistema debe mostrar el catálogo completo de servicios clínicos ofrecidos y permitir su exploración mediante filtros por tipo de muestra y rama clínica, facilitando la búsqueda de exámenes por parte del paciente. |
+| RF-03  | Guía y redirección para agendamiento             | El sistema debe guiar al usuario mediante un flujo paso a paso para el agendamiento de citas y permitir la redirección a un sistema externo (Calendly) para completar el proceso de reserva. |
+| RF-04  | Autenticación y roles de usuario                 | El sistema debe permitir el acceso mediante usuario y contraseña para pacientes y personal del laboratorio, diferenciando permisos y funcionalidades según el rol autenticado. |
+| RF-05  | Registro y administración de pacientes           | El sistema debe permitir al personal del laboratorio registrar pacientes con información clínica básica, gestionar órdenes médicas asociadas y asignar uno o varios exámenes a cada orden. |
+| RF-06  | Historial clínico del paciente                   | El sistema debe almacenar y mantener el historial clínico de exámenes del paciente, garantizando su consulta organizada y cronológica. |
+| RF-07  | Ingreso y publicación de resultados              | El sistema debe permitir al personal del laboratorio ingresar resultados de exámenes clínicos y publicarlos de forma segura para su consulta por parte del paciente. |
+| RF-08  | Consulta, descarga y generación de resultados    | El sistema debe permitir al paciente consultar resultados específicos, descargarlos y generar un archivo PDF con sus resultados clínicos. |
+| RF-09  | Notificación de disponibilidad de resultados     | El sistema debe notificar automáticamente al paciente cuando sus resultados clínicos estén disponibles para consulta. |
+| RF-10  | Chat omnipresente y asistido                     | El sistema debe ofrecer un widget de chat accesible desde cualquier página, capaz de mantener el contexto de la conversación durante la sesión. |
+| RF-11  | Comprensión de lenguaje natural y documentos     | El sistema debe permitir al paciente escribir solicitudes de exámenes en lenguaje natural, adjuntar órdenes médicas en formato PDF y reconocer exámenes incluso con variaciones ortográficas o sinónimos. |
+| RF-12  | Manejo de ambigüedad y atención humana           | Cuando el sistema no identifique un examen solicitado, el sistema debe sugerir exámenes similares o facilitar la opción de contacto con un humano vía WhatsApp. |
+| RF-13  | Explicación de resultados en lenguaje no técnico | El sistema debe explicar los parámetros de los resultados clínicos en un lenguaje comprensible para pacientes no especializados. |
+| RF-14  | Recomendaciones de bienestar personalizadas      | El sistema debe generar recomendaciones generales de bienestar basadas en los resultados, personalizadas según valores fuera de rango, sin incluir diagnósticos ni tratamientos médicos. |
 
 ---
 
