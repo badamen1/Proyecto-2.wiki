@@ -185,12 +185,144 @@ El sistema está diseñado para operar en un entorno de laboratorio clínico de 
 
 El dominio del sistema está compuesto por las siguientes entidades principales:
 
-- **Paciente:** Persona que accede a la aplicación para consultar resultados y agendar citas.
-- **Personal del laboratorio:** Incluye auxiliares de enfermería y bacteriólogos, encargados del registro de muestras y resultados.
-- **Examen clínico:** Representa los diferentes análisis que ofrece el laboratorio.
-- **Orden médica:** Agrupa uno o varios exámenes asociados a un paciente.
-- **Resultado clínico:** Información generada a partir del análisis de una muestra.
-- **Cita:** Registro de la fecha y hora para la toma de muestras.
+## Paciente
+
+El paciente es la persona que se realiza los exámenes clínicos en el laboratorio.
+
+**Responsabilidades:**
+- Consultar y descargar resultados
+- Asociar a órdenes médicas
+- Mantener historial clínico
+
+**Atributos clave:**
+- ID paciente
+- Nombre completo
+- Documento de identidad
+- Fecha de nacimiento
+- Datos de contacto
+- Usuario del sistema
+
+## Personal del Laboratorio
+
+Usuario interno del sistema que realiza operación clínica.
+
+**Tipos:**
+- Auxiliar de enfermería
+- Bacteriólogo
+
+**Responsabilidades:**
+- Registrar toma de muestras
+- Ingresar y validar resultados
+- Gestionar pacientes y órdenes
+
+**Atributos clave:**
+- ID personal
+- Nombre
+- Rol
+- Usuario del sistema
+
+## Empresa Remitente
+
+Entidades externas (otro laboratorio o institución médica) que envían órdenes médicas hacia el laboratorio.
+
+**Responsabilidades:**
+- Consultar estado de órdenes remitidas
+- Descargar resultados de los asociados
+
+**Atributos clave:**
+- ID empresa
+- Nombre
+- NIT
+- Usuario del sistema
+
+## Orden Médica
+
+Documento que une uno o varios exámenes solicitados para un paciente.
+
+**Responsabilidades:**
+- Asociar paciente con exámenes
+- Servir como base para resultados clínicos
+
+**Atributos clave:**
+- ID orden
+- Fecha de emisión
+- Estado
+- Paciente asociado
+- Empresa remitente (opcional)
+
+## Examen Clínico
+
+Representa un tipo de prueba ofrecida por el laboratorio.
+
+**Responsabilidades:**
+- Definir tipo de muestra
+- Definir tipo de resultado (cualitativo / cuantitativo)
+
+**Atributos clave:**
+- ID examen
+- Nombre
+- Tipo de muestra
+- Tipo de examen
+- Unidades de medida
+
+## Resultado Clínico
+
+Información generada tras el análisis de una muestra.
+
+**Responsabilidades:**
+- Almacenar resultados por examen
+- Asociarse a una orden médica
+
+**Atributos clave:**
+- ID resultado
+- Valor del resultado
+- Observaciones
+- Fecha de validación
+- Examen asociado
+
+## Cita
+
+Representa el agendamiento para la toma de muestras.
+
+**Responsabilidades:**
+- Registrar fecha y hora de atención
+- Asociarse a un paciente
+
+**Atributos clave:**
+- ID cita
+- Fecha
+- Hora
+- Estado
+- Paciente asociado
+
+## Inventario
+
+Representa los reactivos e insumos del laboratorio.
+
+**Responsabilidades:**
+- Controlar disponibilidad
+- Generar alertas por mínimos
+
+**Atributos clave:**
+- ID insumo
+- Nombre
+- Cantidad disponible
+- Unidad de medida
+- Nivel mínimo
+
+## Movimiento de Inventario
+
+Registro histórico de entradas y salidas de inventario.
+
+**Responsabilidades:**
+- Registrar reposiciones y consumos
+
+**Atributos clave:**
+- ID movimiento
+- Tipo (entrada/salida)
+- Cantidad
+- Fecha
+- Insumo asociado
 
 Estas entidades se relacionan entre sí para permitir la trazabilidad completa del proceso clínico, desde la toma de la muestra hasta la entrega de resultados.
 
