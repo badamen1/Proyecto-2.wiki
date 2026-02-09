@@ -150,7 +150,8 @@ Este apartado describe el alcance del **MVP (Producto Mínimo Viable)** que se d
 El MVP se enfocará en cubrir las funcionalidades esenciales para la operación básica del laboratorio y la interacción con los pacientes, incluyendo:
 - Consulta de servicios clínicos.
 - Agendamiento de citas mediante redirección a un sistema externo.
-- Registro y gestión básica de pacientes.
+- Registro y gestión básica de pacientes
+- Gestión de inventario
 - Ingreso y publicación de resultados clínicos.
 - Consulta y descarga de resultados por parte del paciente.
 - Comunicación básica mediante un chat asistido.
