@@ -103,10 +103,10 @@ Por cada aplicación se debe especificar:
 - Factor diferenciador frente a la solución propuesta
 
 | Aplicación | Diferenciador |
-|-----------|---------|-------|---------------|
-|BIOFERENCIA|                   |
-|SYNLAB|                     |
-|CENTROLAB                  |
+|-----------|-----------------|
+|BIOFERENCIA| Solo funciona para usuarios registrados                  |
+|SYNLAB| Pagina muy completa pero no hacen uso de inteligencia artificial para una mejor asesoría al paciente                     |
+|CENTROLAB| Al ser una pagina que reúne los servicios del hospital mas los de el laboratorio, es mucha información y no esta bien centrificada|
 
 ---
 
