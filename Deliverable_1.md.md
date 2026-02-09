@@ -78,69 +78,6 @@ En este apartado se listan y definen los conceptos, términos o expresiones téc
 # Sección 2. Determinación de necesidades
 
 ## Requisitos funcionales
-
-Identificación y Elicitación de Requisitos Funcionales
-
-Para la identificación de los requisitos funcionales del sistema se aplicaron técnicas de Elicitación de Requerimientos, con el fin de comprender el contexto operativo de un laboratorio clínico y definir las funcionalidades necesarias para mejorar la entrega y consulta de resultados clínicos mediante una plataforma digital.
-
-El proceso se llevó a cabo principalmente a través de trabajo colaborativo entre nosotros, basándose en el conocimiento previo del dominio del problema.
-
-Técnicas de Elicitación Utilizadas
-1. Lluvia de ideas
-
-Se realizaron sesiones de lluvia de ideas entre los dos integrantes del equipo de desarrollo, tanto de forma presencial como virtual.
-Durante estas sesiones se discutieron:
-
-Los procesos actuales del laboratorio clínico.
-
-Las limitaciones del modelo tradicional de entrega de resultados.
-
-Las oportunidades de digitalización, especialmente en la consulta y experiencia remota de la entrega resultados por parte de los pacientes.
-
-Estas sesiones permitieron identificar las funcionalidades principales del sistema y estructurarlas posteriormente en épicas e historias de usuario.
-
-2. Análisis del dominio del problema (experiencia previa)
-
-Uno de los integrantes del equipo cuenta con experiencia previa en el entorno de un laboratorio clínico, lo que permitió describir y explicar al otro integrante:
-
-El flujo actual de atención a pacientes.
-
-El proceso de registro y manejo de órdenes médicas.
-
-La forma en que se generan, almacenan y entregan los resultados clínicos.
-
-Las dificultades actuales en la entrega física o manual de resultados.
-
-Este conocimiento fue clave para identificar la oportunidad de ofrecer una solución de digitalización, enfocada en mejorar la accesibilidad, seguridad, eficiencia y experiencia en la entrega de resultados a los pacientes.
-
-3. Reuniones de validación internas
-
-Se realizaron reuniones internas entre los dos integrantes del equipo para validar las ideas propuestas, depurar requisitos y definir el alcance del sistema.
-Estas reuniones permitieron priorizar las funcionalidades más relevantes para una primera versión del producto, enfocándose en el valor que aporta la digitalización del proceso de entrega de resultados.
-
-Personas que Participaron
-
-En el proceso de elicitación de requisitos participaron únicamente:
-
-Los dos integrantes del equipo de desarrollo del proyecto.
-
-Uno de los integrantes aportó conocimiento del contexto real de funcionamiento de un laboratorio clínico, mientras que el otro contribuyó desde el análisis técnico y estructuración del sistema.
-
-Fechas de Realización
-
-El proceso de elicitación de requisitos se llevó a cabo durante la semana posterior a haber elegido este proyecto.
-
-Evidencias del Proceso
-
-Como evidencia del proceso de elicitación de requisitos se cuenta con:
-
-Backlog del producto con épicas e historias de usuario.
-
-Diagramas y representaciones visuales como el User Story Mapping, donde se organiza el flujo funcional del sistema.
-
-Reuniones con el Product Owner y con el equipo de desarrollo
-
-# Definición de los Requisitos Funcionales
 RF-01. Navegación y contacto global
 El sistema debe permitir la navegación fluida entre todas sus vistas y mostrar de forma persistente opciones de contacto, incluyendo un botón de WhatsApp con mensaje predefinido y un mapa de Google Maps con la ubicación del laboratorio en el footer.
 
