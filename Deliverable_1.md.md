@@ -93,21 +93,13 @@ En este apartado se listan y definen los conceptos, términos o expresiones téc
 
 ## Análisis de la competencia
 
-En esta sección se identifican **mínimo tres (3) aplicaciones** que ofrezcan funcionalidades similares a las que se planean implementar en el proyecto.
+| Aplicación   | Diferenciador |
+|-------------|---------------|
+| **BIOFERENCIA** | Plataforma enfocada exclusivamente en usuarios registrados. Su principal limitación es que no ofrece información ni orientación previa a pacientes que aún no están vinculados al sistema, lo que reduce la accesibilidad inicial. |
+| **SYNLAB** | Sitio web robusto y bien estructurado, con amplia información sobre servicios clínicos. Sin embargo, no incorpora herramientas de inteligencia artificial ni mecanismos de asesoría personalizada que ayuden al paciente a comprender mejor sus exámenes o resultados. |
+| **CENTROLAB** | Plataforma integrada a un hospital, donde se mezclan servicios clínicos generales con los del laboratorio. Esta integración genera una sobrecarga de información y dificulta que el usuario se enfoque exclusivamente en los servicios de laboratorio clínico. |
 
-Por cada aplicación se debe especificar:
-
-- Empresa que la ofrece  
-- Costo (si aplica)  
-- Breve descripción  
-- Factor diferenciador frente a la solución propuesta
-
-| Aplicación | Diferenciador |
-|-----------|-----------------|
-|BIOFERENCIA| Solo funciona para usuarios registrados                  |
-|SYNLAB| Pagina muy completa pero no hacen uso de inteligencia artificial para una mejor asesoría al paciente                     |
-|CENTROLAB| Al ser una pagina que reúne los servicios del hospital mas los de el laboratorio, es mucha información y no esta bien centrificada|
-
+El análisis de las aplicaciones existentes evidencia que, aunque estas plataformas ofrecen servicios funcionales y consolidados, presentan limitaciones en términos de accesibilidad, enfoque y acompañamiento al paciente. En cambio, la aplicación web propuesta busca diferenciarse al ofrecer una experiencia más clara y centrada en el paciente, integrando orientación inteligente, comunicación accesible y una estructura enfocada exclusivamente en los procesos del laboratorio clínico.
 ---
 
 # Sección 3. User Story Mapping y Backlog del Producto
