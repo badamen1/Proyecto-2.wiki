@@ -367,9 +367,8 @@ Este diseño se justifica por:
 
 ### Prototipo
 
-Se presentará un **prototipo dinámico (mockup interactivo)** de la aplicación web, el cual permitirá visualizar la navegación entre pantallas, los flujos principales del sistema y la interacción del usuario con las funcionalidades clave.
 
-Este prototipo servirá como base para las primeras pruebas de aceptación y validación con los usuarios finales.
+Link mockup: https://www.figma.com/make/vVRfRKxZmI38UhP0D0N1Xa/Sin-t%C3%ADtulo?fullscreen=1&t=5SWpPrwBX86t6rja-1
 
 ---
 
