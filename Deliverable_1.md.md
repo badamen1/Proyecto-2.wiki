@@ -31,7 +31,7 @@ La aplicación web permitirá:
 
 La Aplicación Web del Laboratorio Clínico es el sistema central que recibe, procesa y distribuye la información relacionada con pacientes, muestras y resultados de exámenes.
 
-<img width="1019" height="533" alt="image" src="https://github.com/user-attachments/assets/416e8857-da39-4e99-aedd-ae6da4a8a468" />
+<img width="1264" height="648" alt="image" src="https://github.com/user-attachments/assets/96ae23ba-a997-4b10-a896-014076f3b573" />
 
 Link diagrama: https://miro.com/app/board/uXjVGElbzGU=/
 
