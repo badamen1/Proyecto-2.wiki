@@ -256,6 +256,9 @@ Responsabilidades:
 Registrar reposiciones y consumos
 
 ![Bioanalisis drawio](https://github.com/user-attachments/assets/4b74c471-e1d1-4bcc-aaea-9adef32cface)
+
+Link: https://drive.google.com/file/d/11sVvQ7JCJzqgtgwyDGqBwwaPkS9om6Y2/view?usp=sharing
+
 ---
 
 # Componentes y Subsistemas de la Arquitectura del Proyecto
@@ -323,14 +326,9 @@ Su objetivo principal es salvaguardar la confidencialidad y la integridad de los
 ---
 
 ### Diagrama de Componentes del Sistema
+![Diagrama de Componentes Bioanalisis drawio](https://github.com/user-attachments/assets/e4616078-52e6-4748-a548-dbb1f89cdcf1)
 
-El diagrama de componentes representa la solución arquitectónica propuesta, mostrando la interacción entre el frontend, el backend, los módulos internos y la base de datos.
-
-Este diseño se justifica por:
-- Separación clara de responsabilidades.
-- Facilidad de mantenimiento y escalabilidad.
-- Adecuación a una aplicación web con manejo de información sensible.
-- Cumplimiento de los requisitos no funcionales prioritarios, especialmente seguridad y disponibilidad.
+Link: https://drive.google.com/file/d/1UQ2GbD50c0H5mpj5ysrNf-I3ovsBoif5/view?usp=sharing
 
 ---
 
