@@ -101,6 +101,11 @@ En este apartado se listan y definen los conceptos, términos o expresiones téc
 | **SYNLAB**      | Sitio web robusto y bien estructurado, con amplia información sobre servicios clínicos. Sin embargo, no incorpora herramientas de inteligencia artificial ni mecanismos de asesoría personalizada que faciliten la comprensión de exámenes y resultados clínicos por parte del paciente. |
 | **CENTROLAB**   | Plataforma integrada a un hospital, donde se combinan servicios hospitalarios generales con los del laboratorio clínico. Esta integración genera una sobrecarga de información y dificulta que el usuario se enfoque exclusivamente en los servicios del laboratorio. |
 
+Enlaces a plataformas:
+- https://resultadosbioreferencia.atheneasoluciones.com/Account/RecuperarContrasena?returnurl=consultapaciente
+- https://www.centrolab.com.co/resultados
+- https://www.synlab.co/portal-de-resultados/laboratorio-clinico/
+
 
 
 El análisis de las aplicaciones existentes evidencia que, aunque estas plataformas ofrecen servicios funcionales y consolidados, presentan limitaciones en términos de accesibilidad, enfoque y acompañamiento al paciente. En cambio, la aplicación web propuesta busca diferenciarse al ofrecer una experiencia más clara y centrada en el paciente, integrando orientación inteligente, comunicación accesible y una estructura enfocada exclusivamente en los procesos del laboratorio clínico.
