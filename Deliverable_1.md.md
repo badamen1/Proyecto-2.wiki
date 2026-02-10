@@ -258,21 +258,67 @@ Registrar reposiciones y consumos
 ![Bioanalisis drawio](https://github.com/user-attachments/assets/4b74c471-e1d1-4bcc-aaea-9adef32cface)
 ---
 
-### Descripción de los Componentes
+# Componentes y Subsistemas de la Arquitectura del Proyecto
 
-La arquitectura del sistema se compone de los siguientes componentes principales:
+El sistema propuesto se fundamenta en una **arquitectura Cliente–Servidor**, con una separación clara de responsabilidades entre la **capa de presentación (frontend)**, la **lógica de negocio (backend)** y la **capa de persistencia de datos**. Este enfoque arquitectónico permite mejorar la mantenibilidad, escalabilidad y seguridad del sistema.
 
-- **Frontend Web:** Interfaz gráfica utilizada por pacientes y personal del laboratorio.
-  - Tecnología: Aplicación web responsiva.
-- **Backend / API:** Encargado de la lógica de negocio, validaciones y control de acceso.
-  - Tecnología: API REST.
-- **Módulo de Autenticación:** Gestiona el inicio de sesión y los roles de usuario.
-- **Módulo de Gestión Clínica:** Maneja pacientes, órdenes médicas, exámenes y resultados.
-- **Base de Datos:** Almacena información clínica y administrativa.
-- **Módulo de Notificaciones:** Envía avisos al paciente cuando los resultados están disponibles.
-- **Chat Asistido:** Permite la comunicación entre el paciente y el sistema o personal humano.
+A continuación, se describen los principales componentes y subsistemas que conforman la arquitectura, junto con las tecnologías utilizadas para su implementación.
 
-Cada componente interactúa mediante interfaces bien definidas para garantizar modularidad y escalabilidad.
+## Componente de Presentación (Frontend Web)
+
+Este componente es responsable de la **interacción directa con los usuarios del sistema**, proporcionando las interfaces necesarias para que pacientes, personal del laboratorio y empresas remitentes puedan acceder a las funcionalidades de manera intuitiva, eficiente y segura.
+
+Además, gestiona la navegación entre vistas y la comunicación con el backend mediante servicios web.
+
+## Componente de Lógica de Negocio (Backend / API)
+
+Este componente centraliza la **lógica de negocio del sistema**, encargándose de validar las reglas del dominio clínico, gestionar los procesos operativos del laboratorio y controlar el acceso a la información.
+
+El backend expone una **API RESTful**, la cual es consumida por el frontend para el intercambio de datos de forma estructurada y segura.
+
+## Componente de Persistencia de Datos (Base de Datos)
+
+Este componente se encarga del **almacenamiento persistente de la información del sistema**, garantizando la integridad, consistencia y disponibilidad de los datos clínicos y administrativos.
+
+La persistencia se gestiona mediante un sistema de base de datos relacional que soporta transacciones y relaciones complejas, fundamentales para el contexto de un laboratorio clínico.
+
+## Componente de Autenticación y Autorización
+
+Este componente controla el **acceso seguro al sistema**, verificando la identidad de los usuarios y restringiendo el acceso a las funcionalidades según su rol (paciente, personal del laboratorio o empresa remitente).
+
+Permite asegurar que cada usuario solo pueda acceder a la información y operaciones que le correspondan.
+
+## Componente de Integración con Servicios Externos
+
+Este componente permite la **interacción con servicios externos** que complementan la funcionalidad principal del laboratorio, sin que la lógica crítica del sistema dependa directamente de ellos.
+
+Entre estos servicios se incluyen plataformas de agendamiento, servicios de localización y herramientas de procesamiento inteligente.
+
+## Componente de Seguridad y Comunicaciones
+
+Este componente garantiza la **comunicación segura** entre los distintos componentes del sistema, protegiendo la información sensible mediante mecanismos de autenticación, autorización y control de acceso.
+
+Su objetivo principal es salvaguardar la confidencialidad y la integridad de los datos durante su transmisión y procesamiento.
+
+## Tecnologías Propuestas
+
+- **Frontend:**  
+  *Next.js con TypeScript*, seleccionado por su soporte a componentes reutilizables, renderizado del lado del servidor (SEO) y alto rendimiento en aplicaciones web modernas.
+
+- **Backend:**  
+  *Django REST Framework*, elegido por su estructura robusta, claridad arquitectónica y facilidad para desarrollar APIs RESTful seguras y escalables.
+
+- **Persistencia de Datos:**  
+  *PostgreSQL*, base de datos relacional adecuada para sistemas altamente transaccionales y con requerimientos de integridad de datos.
+
+- **Integraciones Externas:**  
+  *Calendly*, *OpenAI u OLLAMA*, *Google Maps* y *API de VELEZLAB*.
+
+- **Control de Versiones:**  
+  *Git*.
+
+- **Repositorio de Código:**  
+  *GitHub*.
 
 ---
 
