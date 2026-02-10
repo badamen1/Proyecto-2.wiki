@@ -116,7 +116,7 @@ El análisis de las aplicaciones existentes evidencia que, aunque estas platafor
 # Sección 3. User Story Mapping y Backlog del Producto
 
 ## Story Mapping
-![Copia de User Story Mapping (1)](https://github.com/user-attachments/assets/2bb5a841-a677-4c5a-88f6-50acfbec0e3d)
+![Copia de User Story Mapping (2)](https://github.com/user-attachments/assets/3a43f420-5386-4024-ad3b-749064f008e4)
 
 
 Link del User Story mapping https://miro.com/app/board/uXjVGCuYLyI=/?share_link_id=852794088447
