@@ -209,41 +209,15 @@ El sistema propuesto se fundamenta en una **arquitectura Cliente–Servidor**, c
 
 A continuación, se describen los principales componentes y subsistemas que conforman la arquitectura, junto con las tecnologías utilizadas para su implementación.
 
-## Componente de Presentación (Frontend Web)
+| Componente | Descripción |
+|----------|-------------|
+| **Componente de Presentación (Frontend Web)** | Responsable de la interacción directa con los usuarios del sistema. Proporciona interfaces intuitivas, eficientes y seguras para pacientes, personal del laboratorio y empresas remitentes. Gestiona la navegación entre vistas y la comunicación con el backend mediante servicios web. |
+| **Componente de Lógica de Negocio (Backend / API)** | Centraliza la lógica de negocio del sistema. Valida las reglas del dominio clínico, gestiona los procesos operativos del laboratorio y controla el acceso a la información. Expone una API RESTful consumida por el frontend para el intercambio estructurado y seguro de datos. |
+| **Componente de Persistencia de Datos (Base de Datos)** | Encargado del almacenamiento persistente de la información clínica y administrativa. Garantiza integridad, consistencia y disponibilidad de los datos mediante una base de datos relacional que soporta transacciones y relaciones complejas. |
+| **Componente de Autenticación y Autorización** | Controla el acceso seguro al sistema verificando la identidad de los usuarios y restringiendo funcionalidades según su rol (paciente, personal del laboratorio o empresa remitente). Asegura que cada usuario solo acceda a la información que le corresponde. |
+| **Componente de Integración con Servicios Externos** | Permite la interacción con servicios externos que complementan el sistema sin afectar la lógica crítica. Incluye plataformas de agendamiento, servicios de localización y herramientas de procesamiento inteligente. |
+| **Componente de Seguridad y Comunicaciones** | Garantiza la comunicación segura entre los componentes del sistema. Protege la información sensible mediante autenticación, autorización y control de acceso, asegurando la confidencialidad e integridad de los datos durante su transmisión y procesamiento. |
 
-Este componente es responsable de la **interacción directa con los usuarios del sistema**, proporcionando las interfaces necesarias para que pacientes, personal del laboratorio y empresas remitentes puedan acceder a las funcionalidades de manera intuitiva, eficiente y segura.
-
-Además, gestiona la navegación entre vistas y la comunicación con el backend mediante servicios web.
-
-## Componente de Lógica de Negocio (Backend / API)
-
-Este componente centraliza la **lógica de negocio del sistema**, encargándose de validar las reglas del dominio clínico, gestionar los procesos operativos del laboratorio y controlar el acceso a la información.
-
-El backend expone una **API RESTful**, la cual es consumida por el frontend para el intercambio de datos de forma estructurada y segura.
-
-## Componente de Persistencia de Datos (Base de Datos)
-
-Este componente se encarga del **almacenamiento persistente de la información del sistema**, garantizando la integridad, consistencia y disponibilidad de los datos clínicos y administrativos.
-
-La persistencia se gestiona mediante un sistema de base de datos relacional que soporta transacciones y relaciones complejas, fundamentales para el contexto de un laboratorio clínico.
-
-## Componente de Autenticación y Autorización
-
-Este componente controla el **acceso seguro al sistema**, verificando la identidad de los usuarios y restringiendo el acceso a las funcionalidades según su rol (paciente, personal del laboratorio o empresa remitente).
-
-Permite asegurar que cada usuario solo pueda acceder a la información y operaciones que le correspondan.
-
-## Componente de Integración con Servicios Externos
-
-Este componente permite la **interacción con servicios externos** que complementan la funcionalidad principal del laboratorio, sin que la lógica crítica del sistema dependa directamente de ellos.
-
-Entre estos servicios se incluyen plataformas de agendamiento, servicios de localización y herramientas de procesamiento inteligente.
-
-## Componente de Seguridad y Comunicaciones
-
-Este componente garantiza la **comunicación segura** entre los distintos componentes del sistema, protegiendo la información sensible mediante mecanismos de autenticación, autorización y control de acceso.
-
-Su objetivo principal es salvaguardar la confidencialidad y la integridad de los datos durante su transmisión y procesamiento.
 
 ## Tecnologías Propuestas
 
