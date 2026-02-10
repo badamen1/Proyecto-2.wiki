@@ -133,17 +133,18 @@ Backlog: https://github.com/users/badamen1/projects/3/views/1
 ---
 
 ## Sprint 1 – Planning
+# Historias de Usuario – Sistema de Laboratorio Clínico
 
-En esta sección se detallan las historias de usuario asignadas al **Sprint 1**.
+| ID | Título | Historia de Usuario | Tareas | Criterios de Aceptación | Estimación |
+|----|--------|--------------------|--------|------------------------|------------|
+| HU-01 | Navegación general del sistema | Como visitante, quiero navegar entre todas las vistas del sistema, para acceder fácilmente a la información del laboratorio. | - Diseñar estructura básica de navegación (menú principal).<br>- Crear vistas principales (inicio, servicios, contacto).<br>- Implementar enlaces entre vistas.<br>- Validar navegación desde diferentes páginas. | - El usuario puede moverse entre todas las vistas sin errores.<br>- El menú está disponible en todas las páginas.<br>- No existen enlaces rotos. | 5 puntos de historia |
+| HU-02 | Botón de contacto por WhatsApp | Como visitante, quiero ver un botón de WhatsApp visible desde cualquier página, para contactar rápidamente al laboratorio. | - Definir número oficial del laboratorio.<br>- Agregar botón flotante visible en todas las vistas.<br>- Configurar redirección automática a WhatsApp.<br>- Probar funcionamiento en desktop y móvil. | - El botón es visible desde cualquier página.<br>- Al hacer clic, abre WhatsApp con el número correcto.<br>- Funciona sin afectar la navegación. | 3 puntos de historia |
+| HU-03 | Visualización de ubicación del laboratorio | Como visitante, quiero visualizar la ubicación del laboratorio en un mapa, para saber cómo llegar. | - Definir dirección oficial del laboratorio.<br>- Integrar mapa embebido.<br>- Mostrar la ubicación en la vista de contacto.<br>- Validar que el mapa cargue correctamente. | - El mapa se muestra correctamente.<br>- La ubicación corresponde a la dirección real.<br>- Es accesible desde la navegación principal. | 3 puntos de historia |
+| HU-04 | Catálogo de servicios clínicos | Como paciente, quiero ver el catálogo completo de servicios clínicos, para conocer los exámenes disponibles. | - Diseñar vista de catálogo.<br>- Conectar la vista a la base de datos local.<br>- Mostrar nombre, descripción básica y tipo de examen.<br>- Validar carga correcta de datos. | - El catálogo muestra todos los exámenes registrados.<br>- La información es clara y legible.<br>- No se muestran datos vacíos o inconsistentes. | 5 puntos de historia |
+| HU-05 | Inicio de sesión de pacientes | Como paciente, quiero ingresar al sistema con usuario y contraseña, para acceder de forma segura a mi información clínica. | - Crear formulario de inicio de sesión.<br>- Validar credenciales contra la base de datos local.<br>- Manejar errores de autenticación.<br>- Redirigir al panel del paciente. | - El paciente puede iniciar sesión con credenciales válidas.<br>- El sistema rechaza accesos incorrectos.<br>- La sesión se mantiene activa mientras navega. | 8 puntos de historia |
+| HU-06 | Control de acceso por roles | Como sistema, quiero diferenciar los permisos según el rol del usuario, para proteger la información sensible. | - Definir roles básicos (paciente, personal).<br>- Configurar reglas de acceso por rol.<br>- Restringir vistas sensibles.<br>- Probar accesos no autorizados. | - Un paciente solo accede a su información.<br>- El personal accede a funciones administrativas.<br>- El sistema bloquea accesos indebidos. | 8 puntos de historia |
+| HU-14 | Agendamiento de toma de muestra a domicilio | Como paciente, quiero agendar la toma de muestra a domicilio, indicando mi dirección y datos de contacto, para realizarme los exámenes sin desplazarme al laboratorio. | - Diseñar formulario de solicitud de toma de muestra a domicilio.<br>- Capturar dirección, referencias y datos de contacto.<br>- Validar disponibilidad del servicio según zona.<br>- Integrar el agendamiento con Calendly.<br>- Registrar la solicitud de toma de muestra en el sistema.<br>- Notificar al personal del laboratorio sobre la solicitud. | - El paciente puede solicitar toma de muestra a domicilio desde el sistema.<br>- La dirección y datos de contacto quedan registrados correctamente.<br>- El sistema confirma que la solicitud fue enviada.<br>- El personal del laboratorio puede consultar las solicitudes registradas.<br>- La solicitud no modifica información clínica proveniente de FASIL. | 8 puntos de historia |
 
-Cada historia de usuario debe incluir obligatoriamente:
-
-- Lista de tareas a realizar  
-- Criterios de aceptación  
-- Estimación de esfuerzo  
-- Responsable  
-
-Esta información debe reflejar la planificación real del Sprint y estar alineada con el Backlog del producto.
 
 # Diseño de la Arquitectura
 
