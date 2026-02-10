@@ -182,8 +182,80 @@ El sistema está diseñado para operar en un entorno de laboratorio clínico de 
 ---
 
 ### Modelado del Dominio
+**Paciente**
+El paciente es la persona que se realiza los exámenes clínicos en el laboratorio.
 
+Responsabilidades:
 
+Consultar y descargar resultados
+Asociar a órdenes médicas
+Mantener historial clínico
+
+**Personal del Laboratorio**
+Usuario interno del sistema que realiza operación clínica.
+
+Tipos:
+Auxiliar de enfermería
+Bacteriólogo
+
+Responsabilidades:
+Registrar toma de muestras
+Ingresar y validar resultados
+Gestionar pacientes y órdenes
+
+**Empresa Remitente**
+Entidades externas (otro laboratorio o institución médica) que envían órdenes médicas hacia el laboratorio.
+
+Responsabilidades:
+
+Consultar estado de órdenes remitidas
+Descargar resultados de los asociados
+
+**Orden Médica**
+Documento que une uno o varios exámenes solicitados para un paciente.
+
+Responsabilidades:
+Asociar paciente con exámenes
+Servir como base para resultados clínicos
+
+**Examen Clínico**
+Representa un tipo de prueba ofrecida por el laboratorio.
+
+Responsabilidades:
+
+Definir tipo de muestra
+Definir tipo de resultado (cualitativo / cuantitativo)
+
+**Resultado Clínico**
+Información generada tras el análisis de una muestra.
+
+Responsabilidades:
+
+Almacenar resultados por examen
+Asociarse a una orden médica
+
+**Cita**
+Representa el agendamiento para la toma de muestras.
+
+Responsabilidades:
+
+Registrar fecha y hora de atención
+Asociarse a un paciente
+
+**Inventario**
+Representa los reactivos e insumos del laboratorio.
+
+Responsabilidades:
+Controlar disponibilidad
+Generar alertas por mínimos
+
+**Movimiento de Inventario**
+Registro histórico de entradas y salidas de inventario.
+
+Responsabilidades:
+Registrar reposiciones y consumos
+
+![Bioanalisis drawio](https://github.com/user-attachments/assets/4b74c471-e1d1-4bcc-aaea-9adef32cface)
 ---
 
 ### Descripción de los Componentes
