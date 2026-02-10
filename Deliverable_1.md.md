@@ -70,6 +70,9 @@ En este apartado se listan y definen los conceptos, términos o expresiones téc
 ---
 
 # Sección 2. Determinación de necesidades
+## Evidencia reuniones con el Product Owner
+<img width="1600" height="850" alt="image" src="https://github.com/user-attachments/assets/5dc0e331-848a-41af-8d5e-a65b0bad687e" />
+<img width="1600" height="829" alt="image" src="https://github.com/user-attachments/assets/2a1ede63-a9fd-40a6-bcfd-0b9f3284e1a6" />
 
 ## Requisitos funcionales
 | ID     | Nombre del Requisito                              | Descripción |
