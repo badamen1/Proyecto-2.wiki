@@ -125,13 +125,7 @@ Link del User Story mapping https://miro.com/app/board/uXjVGCuYLyI=/?share_link_
 
 ## Backlog del producto
 
-El Backlog del producto debe diligenciarse en la plataforma de gestión de proyectos definida por el equipo (por ejemplo, Jira, Trello, GitHub Projects).
-
-Se debe agregar el **enlace al Backlog** dentro de la Wiki o README del repositorio.
-
-**Condiciones mínimas:**
-- Mínimo **20 historias de usuario**
-- Al menos **3 épicas**
+Backlog: https://github.com/users/badamen1/projects/3/views/1
 
 ---
 
