@@ -1,104 +1,237 @@
-# Caso de Negocio – Sprint 1
-## Proyecto: Plataforma Web para Laboratorio Clínico
+# Checklist de Entregables – Sprint 1
+
+Este documento describe qué debe entregarse en cada sección del Sprint 1 para cumplir con los requisitos de la asignatura.
 
 ---
 
-# Sección 1: Descripción del Negocio
+# 1. Caso de Negocio
 
-## Descripción del Negocio
-
-El laboratorio clínico objeto de este proyecto presta servicios de diagnóstico médico mediante la realización de exámenes clínicos a pacientes particulares y a entidades remitentes como clínicas o consultorios médicos.
-
-Actualmente, el laboratorio presenta varias limitaciones en la forma en que gestiona y comunica la información a sus pacientes. Los resultados de los exámenes se entregan únicamente en formato impreso, lo que obliga a los pacientes a desplazarse físicamente al laboratorio para obtenerlos. Además, el laboratorio no cuenta con una página web que permita mostrar información sobre los servicios que ofrece, ni orientar a los pacientes sobre la preparación necesaria antes de realizarse determinados exámenes.
-
-Esta situación genera confusión en los pacientes, pérdida de tiempo en procesos presenciales y una experiencia poco eficiente en la interacción con el laboratorio.
-
-Para abordar esta problemática se propone el desarrollo de una aplicación web que permita centralizar la información del laboratorio, ofrecer orientación clara sobre los servicios disponibles y facilitar el acceso digital a los resultados clínicos.
+Para el Sprint 1 se deben desarrollar **únicamente las siguientes secciones del caso de negocio** dentro de la Wiki del repositorio.
 
 ---
 
-## Misión
+## Sección 1: Descripción del Negocio
 
-Brindar servicios de laboratorio clínico confiables y accesibles mediante el uso de herramientas digitales que permitan mejorar la comunicación con los pacientes, optimizar los procesos internos y facilitar el acceso a la información clínica de manera segura y oportuna.
+En esta sección se debe incluir:
+
+### 1. Descripción del Negocio
+Debe contener:
+
+- Breve explicación del negocio o institución analizada.
+- Contexto actual del laboratorio.
+- Problema principal que enfrenta el negocio.
+- Explicación general de la solución propuesta.
+- Relación entre el problema y la plataforma web que se propone desarrollar.
 
 ---
 
-## Visión
+### 2. Misión
+Debe incluir:
 
-Ser un laboratorio clínico reconocido por la incorporación de soluciones tecnológicas que mejoren la experiencia de los pacientes, optimicen la gestión de la información y contribuyan a la modernización de los servicios de diagnóstico clínico.
+- Propósito principal del negocio.
+- Cómo el negocio aporta valor a sus clientes.
+- Relación con el uso de tecnología o la solución propuesta.
 
 ---
 
-# Sección 2: Análisis del Mercado
+### 3. Visión
+Debe incluir:
+
+- Proyección del negocio a largo plazo.
+- Objetivo futuro del laboratorio.
+- Cómo la solución tecnológica contribuye a ese futuro.
+
+---
+
+# 2. Análisis del Mercado
+
+Esta sección debe analizar el entorno del negocio y los usuarios del sistema.
+
+---
 
 ## Investigación de Mercado
 
-Para comprender el contexto del mercado se realizó un análisis de plataformas web de laboratorios clínicos que actualmente ofrecen servicios de consulta de resultados o información sobre exámenes médicos.
+Debe incluir:
 
-Entre las plataformas analizadas se encuentran:
-
-| Aplicación | Diferenciador |
-|-------------|---------------|
-| **BIOFERENCIA** | Plataforma enfocada exclusivamente en usuarios registrados. Su principal limitación es que no ofrece información ni orientación previa a pacientes que aún no están vinculados al sistema, lo que reduce la accesibilidad inicial y la experiencia de nuevos usuarios. |
-| **SYNLAB** | Sitio web robusto y bien estructurado, con amplia información sobre servicios clínicos. Sin embargo, no incorpora herramientas de inteligencia artificial ni mecanismos de asesoría personalizada que faciliten la comprensión de exámenes y resultados clínicos por parte del paciente. |
-| **CENTROLAB** | Plataforma integrada a un hospital, donde se combinan servicios hospitalarios generales con los del laboratorio clínico. Esta integración genera una sobrecarga de información y dificulta que el usuario se enfoque exclusivamente en los servicios del laboratorio. |
-
-El análisis de estas plataformas permite identificar oportunidades de mejora relacionadas con la claridad de la información, la orientación al paciente y la experiencia digital durante el proceso de consulta de resultados.
+- Análisis de plataformas o laboratorios similares.
+- Comparación entre diferentes soluciones existentes.
+- Identificación de fortalezas y debilidades de esas plataformas.
+- Inclusión de enlaces o fuentes de referencia utilizadas.
 
 ---
 
 ## Segmentación del Mercado
 
-El mercado de los laboratorios clínicos puede segmentarse según los diferentes tipos de usuarios que interactúan con los servicios del laboratorio.
+Debe incluir:
 
-Los principales segmentos identificados son:
-
-- **Pacientes particulares**, que requieren realizarse exámenes clínicos y necesitan acceso claro a la información sobre preparación, servicios disponibles y consulta de resultados.
-- **Personal del laboratorio**, encargado de la gestión de pacientes, registro de muestras y validación de resultados clínicos.
-- **Empresas o instituciones médicas remitentes**, como clínicas, hospitales o consultorios médicos, que envían pacientes al laboratorio para la realización de exámenes diagnósticos.
-
-Cada uno de estos segmentos presenta necesidades específicas relacionadas con el acceso a la información, la gestión de procesos clínicos y la consulta de resultados.
+- Identificación de los diferentes tipos de usuarios del sistema.
+- Clasificación de los usuarios según sus necesidades.
+- Explicación de por qué esos segmentos son relevantes para el sistema.
 
 ---
 
 ## Clientes Objetivo
 
-El principal cliente objetivo del sistema son los **pacientes que requieren acceder a sus resultados clínicos y obtener información clara sobre los servicios ofrecidos por el laboratorio**.
+Debe incluir:
 
-Estos usuarios suelen enfrentar dificultades para comprender los procesos relacionados con los exámenes clínicos, como la preparación previa, el tipo de prueba que se les realizará o la interpretación básica de los resultados.
-
-Adicionalmente, el sistema también está orientado a apoyar las actividades del **personal del laboratorio**, quienes necesitan herramientas digitales para gestionar pacientes, registrar resultados y organizar la información clínica de manera eficiente.
-
-Finalmente, se consideran como usuarios secundarios las **empresas remitentes**, que pueden requerir acceso al estado de las órdenes médicas y a los resultados de los pacientes que han remitido al laboratorio.
+- Identificación del usuario principal del sistema.
+- Descripción del comportamiento de estos usuarios.
+- Problemas o necesidades que enfrentan actualmente.
+- Explicación de cómo la solución propuesta beneficia a estos usuarios.
 
 ---
 
-# Sección 3: Producto o Servicio
+# 3. Producto o Servicio
 
-## Descripción del Producto / Servicio
+Esta sección describe la solución tecnológica propuesta.
 
-El producto propuesto consiste en el desarrollo de una aplicación web que permita mejorar la gestión y el acceso a la información del laboratorio clínico.
+---
 
-Esta plataforma permitirá a los pacientes consultar información sobre los servicios del laboratorio, conocer los tipos de exámenes disponibles y recibir orientación sobre la preparación necesaria antes de realizarse determinados estudios clínicos.
+## Descripción del Producto o Servicio
 
-Adicionalmente, el sistema permitirá la consulta digital de resultados clínicos, evitando la necesidad de desplazarse físicamente al laboratorio para obtenerlos.
+Debe incluir:
 
-Por otro lado, el sistema ofrecerá herramientas para el personal del laboratorio que facilitarán la gestión de pacientes, la administración de órdenes médicas y el registro de resultados clínicos.
-
-De esta manera, la plataforma contribuirá a modernizar los procesos del laboratorio y mejorar la experiencia general de los usuarios.
+- Explicación general de la aplicación web propuesta.
+- Funcionalidades principales del sistema.
+- Tipo de usuarios que interactúan con la plataforma.
+- Cómo el sistema mejora los procesos actuales del laboratorio.
 
 ---
 
 ## Propuesta de Valor
 
-La propuesta de valor de la plataforma se centra en mejorar la experiencia de los pacientes y optimizar la gestión de la información clínica mediante el uso de herramientas digitales.
+Debe incluir:
 
-Los principales beneficios que ofrece la solución propuesta son:
+- Beneficios principales que ofrece la solución.
+- Diferenciadores frente a otras plataformas existentes.
+- Cómo la solución resuelve los problemas identificados en el negocio.
+- Valor que el sistema aporta a los usuarios.
 
-- Acceso digital a los resultados clínicos.
-- Información clara sobre los servicios y exámenes ofrecidos por el laboratorio.
-- Orientación sobre la preparación necesaria antes de realizar exámenes clínicos.
-- Centralización de la información del laboratorio en una plataforma accesible.
-- Mejora en la comunicación entre pacientes y personal del laboratorio.
+---
 
-En conjunto, estos elementos permiten ofrecer una experiencia más clara, eficiente y moderna para los usuarios del laboratorio clínico.
+# 4. Pruebas Funcionales
+
+Estas se gestionan en la herramienta de gestión de proyectos (no necesariamente en la Wiki).
+
+---
+
+## Historias de Usuario
+
+Debe existir para el Sprint 1:
+
+- Historias de usuario definidas.
+- Cada historia debe tener:
+  - descripción
+  - rol
+  - objetivo
+  - beneficio.
+
+---
+
+## Criterios de Aceptación
+
+Cada historia de usuario debe incluir criterios redactados en formato similar a:
+
+Dado que ocurre una situación  
+Cuando sucede una acción  
+Entonces debe ocurrir un resultado.
+
+---
+
+## Casos de Prueba (CP)
+
+Para cada historia de usuario debe existir:
+
+- Al menos un caso de prueba funcional.
+- Descripción del escenario de prueba.
+- Pasos a ejecutar.
+- Resultado esperado.
+
+---
+
+## Ejecución de Pruebas
+
+Debe evidenciarse:
+
+- Que los casos de prueba fueron ejecutados.
+- Resultados obtenidos en las pruebas.
+- Evidencias como capturas o registros de ejecución.
+
+---
+
+## Reporte de Errores
+
+Si durante las pruebas se encuentran errores:
+
+- Deben registrarse como **bugs**.
+- Deben estar vinculados a la historia de usuario correspondiente.
+
+---
+
+## Conexión HU – CP – Errores
+
+Debe existir trazabilidad entre:
+
+Historia de Usuario → Caso de Prueba → Error reportado.
+
+---
+
+# 5. Desarrollo MVP V1
+
+Debe existir un desarrollo funcional mínimo en el repositorio.
+
+---
+
+## Cumplimiento Funcional
+
+El MVP debe incluir:
+
+- Implementación de las historias de usuario planeadas para el Sprint 1.
+- Funcionalidades básicas del sistema funcionando.
+
+---
+
+## Gestión Técnica del Desarrollo
+
+El repositorio debe contener:
+
+- Todo el código fuente del proyecto.
+- Uso adecuado de Git (commits, control de versiones).
+- Organización clara de carpetas y archivos del proyecto.
+
+---
+
+# 6. Presentación / Sustentación
+
+Durante la sustentación se debe presentar lo siguiente.
+
+---
+
+## Para el Cliente
+
+- Explicación del Sprint Goal.
+- Avances logrados durante el Sprint.
+- Funcionalidades implementadas.
+- Elementos pendientes o deudas técnicas.
+
+---
+
+## Para el Profesor
+
+Se debe mostrar:
+
+### Desarrollo de Código
+- Demostración funcional del MVP.
+
+### Caso de Negocio
+- Resumen ejecutivo del caso de negocio.
+
+### Pruebas Funcionales
+- Explicación del diseño de casos de prueba.
+- Relación entre historias de usuario y pruebas.
+- Número de errores encontrados.
+
+### Calidad del Software
+- Demostración técnica del repositorio.
+- Organización del código.
+- Uso de herramientas de desarrollo.
