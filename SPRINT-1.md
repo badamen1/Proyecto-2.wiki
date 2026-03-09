@@ -1,237 +1,209 @@
-# Checklist de Entregables – Sprint 1
+# Entregables – Sprint 1
 
-Este documento describe qué debe entregarse en cada sección del Sprint 1 para cumplir con los requisitos de la asignatura.
+Este documento describe **qué debe entregarse en cada sección** del Sprint 1.  
+No contiene las respuestas, solo los elementos que deben desarrollarse.
 
 ---
 
 # 1. Caso de Negocio
 
-Para el Sprint 1 se deben desarrollar **únicamente las siguientes secciones del caso de negocio** dentro de la Wiki del repositorio.
+En esta sección se debe documentar la información básica del negocio y su contexto.
+
+## 1.1 Descripción del Negocio
+
+En esta sección se debe entregar:
+
+- Una explicación general del negocio o institución analizada.
+- Descripción del contexto actual del laboratorio o servicio.
+- Identificación del problema principal que existe actualmente.
+- Explicación general de la solución tecnológica que se propone.
+- Relación entre el problema identificado y el sistema web que se desarrollará.
 
 ---
 
-## Sección 1: Descripción del Negocio
+## 1.2 Misión
 
-En esta sección se debe incluir:
+En esta sección se debe entregar:
 
-### 1. Descripción del Negocio
-Debe contener:
-
-- Breve explicación del negocio o institución analizada.
-- Contexto actual del laboratorio.
-- Problema principal que enfrenta el negocio.
-- Explicación general de la solución propuesta.
-- Relación entre el problema y la plataforma web que se propone desarrollar.
+- Definición del propósito del negocio.
+- Explicación del valor que el negocio ofrece a sus usuarios o clientes.
+- Relación entre la misión del negocio y el uso de la solución tecnológica.
 
 ---
 
-### 2. Misión
-Debe incluir:
+## 1.3 Visión
 
-- Propósito principal del negocio.
-- Cómo el negocio aporta valor a sus clientes.
-- Relación con el uso de tecnología o la solución propuesta.
+En esta sección se debe entregar:
 
----
-
-### 3. Visión
-Debe incluir:
-
-- Proyección del negocio a largo plazo.
-- Objetivo futuro del laboratorio.
-- Cómo la solución tecnológica contribuye a ese futuro.
+- Proyección futura del negocio o laboratorio.
+- Objetivos a largo plazo.
+- Cómo la solución tecnológica contribuye a alcanzar esa visión.
 
 ---
 
 # 2. Análisis del Mercado
 
-Esta sección debe analizar el entorno del negocio y los usuarios del sistema.
+Esta sección busca entender el entorno del negocio y los posibles usuarios del sistema.
 
----
+## 2.1 Investigación de Mercado
 
-## Investigación de Mercado
+En esta sección se debe entregar:
 
-Debe incluir:
-
-- Análisis de plataformas o laboratorios similares.
+- Investigación de plataformas o servicios similares.
 - Comparación entre diferentes soluciones existentes.
-- Identificación de fortalezas y debilidades de esas plataformas.
-- Inclusión de enlaces o fuentes de referencia utilizadas.
+- Identificación de fortalezas y debilidades de esas soluciones.
+- Referencias o enlaces de las fuentes consultadas.
 
 ---
 
-## Segmentación del Mercado
+## 2.2 Segmentación del Mercado
 
-Debe incluir:
+En esta sección se debe entregar:
 
-- Identificación de los diferentes tipos de usuarios del sistema.
-- Clasificación de los usuarios según sus necesidades.
-- Explicación de por qué esos segmentos son relevantes para el sistema.
+- Identificación de los distintos tipos de usuarios del sistema.
+- Clasificación de los usuarios según sus características o necesidades.
+- Explicación de por qué estos segmentos son relevantes para la solución propuesta.
 
 ---
 
-## Clientes Objetivo
+## 2.3 Clientes Objetivo
 
-Debe incluir:
+En esta sección se debe entregar:
 
 - Identificación del usuario principal del sistema.
-- Descripción del comportamiento de estos usuarios.
+- Descripción del perfil de estos usuarios.
 - Problemas o necesidades que enfrentan actualmente.
-- Explicación de cómo la solución propuesta beneficia a estos usuarios.
+- Explicación de cómo la solución propuesta responde a esas necesidades.
 
 ---
 
 # 3. Producto o Servicio
 
-Esta sección describe la solución tecnológica propuesta.
+Esta sección describe la solución tecnológica que se desarrollará.
+
+## 3.1 Descripción del Producto o Servicio
+
+En esta sección se debe entregar:
+
+- Descripción general de la aplicación web propuesta.
+- Explicación de las funcionalidades principales del sistema.
+- Identificación de los tipos de usuarios que interactuarán con la plataforma.
+- Explicación de cómo el sistema mejora o optimiza los procesos actuales.
 
 ---
 
-## Descripción del Producto o Servicio
+## 3.2 Propuesta de Valor
 
-Debe incluir:
+En esta sección se debe entregar:
 
-- Explicación general de la aplicación web propuesta.
-- Funcionalidades principales del sistema.
-- Tipo de usuarios que interactúan con la plataforma.
-- Cómo el sistema mejora los procesos actuales del laboratorio.
-
----
-
-## Propuesta de Valor
-
-Debe incluir:
-
-- Beneficios principales que ofrece la solución.
-- Diferenciadores frente a otras plataformas existentes.
-- Cómo la solución resuelve los problemas identificados en el negocio.
-- Valor que el sistema aporta a los usuarios.
+- Beneficios principales de la solución.
+- Características que diferencian la plataforma de otras soluciones similares.
+- Explicación de cómo el sistema resuelve los problemas identificados.
+- Valor que aporta el sistema a los usuarios.
 
 ---
 
 # 4. Pruebas Funcionales
 
-Estas se gestionan en la herramienta de gestión de proyectos (no necesariamente en la Wiki).
+Esta sección evidencia el proceso de validación del sistema.
+
+## 4.1 Historias de Usuario
+
+Se debe entregar:
+
+- Historias de usuario definidas para el Sprint 1.
+- Cada historia debe incluir:
+  - rol del usuario
+  - funcionalidad solicitada
+  - beneficio esperado.
 
 ---
 
-## Historias de Usuario
+## 4.2 Criterios de Aceptación
 
-Debe existir para el Sprint 1:
+Para cada historia de usuario se debe entregar:
 
-- Historias de usuario definidas.
-- Cada historia debe tener:
-  - descripción
-  - rol
-  - objetivo
-  - beneficio.
+- Criterios de aceptación claros.
+- Redacción en formato estructurado (por ejemplo: Dado / Cuando / Entonces).
 
 ---
 
-## Criterios de Aceptación
+## 4.3 Casos de Prueba
 
-Cada historia de usuario debe incluir criterios redactados en formato similar a:
+Se debe entregar:
 
-Dado que ocurre una situación  
-Cuando sucede una acción  
-Entonces debe ocurrir un resultado.
-
----
-
-## Casos de Prueba (CP)
-
-Para cada historia de usuario debe existir:
-
-- Al menos un caso de prueba funcional.
+- Al menos un caso de prueba por historia de usuario.
 - Descripción del escenario de prueba.
-- Pasos a ejecutar.
+- Pasos que debe seguir el tester.
 - Resultado esperado.
 
 ---
 
-## Ejecución de Pruebas
+## 4.4 Ejecución de Pruebas
 
-Debe evidenciarse:
+Se debe entregar evidencia de:
 
-- Que los casos de prueba fueron ejecutados.
-- Resultados obtenidos en las pruebas.
-- Evidencias como capturas o registros de ejecución.
-
----
-
-## Reporte de Errores
-
-Si durante las pruebas se encuentran errores:
-
-- Deben registrarse como **bugs**.
-- Deben estar vinculados a la historia de usuario correspondiente.
+- Ejecución de los casos de prueba.
+- Resultados obtenidos (éxito o fallo).
+- Evidencias como capturas o registros.
 
 ---
 
-## Conexión HU – CP – Errores
+## 4.5 Reporte de Errores
 
-Debe existir trazabilidad entre:
+Si se detectan errores durante las pruebas, se debe entregar:
 
-Historia de Usuario → Caso de Prueba → Error reportado.
+- Registro del error encontrado.
+- Descripción del problema.
+- Relación con la historia de usuario correspondiente.
 
 ---
 
 # 5. Desarrollo MVP V1
 
-Debe existir un desarrollo funcional mínimo en el repositorio.
+En esta sección se evidencia el desarrollo técnico del proyecto.
+
+## 5.1 Implementación del MVP
+
+Se debe entregar:
+
+- Implementación funcional de las historias de usuario del Sprint 1.
+- Evidencia de que las funcionalidades básicas funcionan correctamente.
 
 ---
 
-## Cumplimiento Funcional
-
-El MVP debe incluir:
-
-- Implementación de las historias de usuario planeadas para el Sprint 1.
-- Funcionalidades básicas del sistema funcionando.
-
----
-
-## Gestión Técnica del Desarrollo
+## 5.2 Repositorio del Proyecto
 
 El repositorio debe contener:
 
-- Todo el código fuente del proyecto.
-- Uso adecuado de Git (commits, control de versiones).
-- Organización clara de carpetas y archivos del proyecto.
+- Código fuente del proyecto.
+- Historial de commits.
+- Organización clara de archivos y carpetas.
+- Uso de control de versiones.
 
 ---
 
-# 6. Presentación / Sustentación
+# 6. Presentación del Sprint
 
-Durante la sustentación se debe presentar lo siguiente.
+Durante la presentación del Sprint se debe mostrar:
 
----
+## 6.1 Avances del Sprint
 
-## Para el Cliente
-
-- Explicación del Sprint Goal.
-- Avances logrados durante el Sprint.
+- Objetivo del Sprint.
 - Funcionalidades implementadas.
-- Elementos pendientes o deudas técnicas.
+- Avances logrados.
 
 ---
 
-## Para el Profesor
+## 6.2 Demostración del Sistema
 
-Se debe mostrar:
-
-### Desarrollo de Código
 - Demostración funcional del MVP.
+- Ejecución de las funcionalidades principales.
 
-### Caso de Negocio
-- Resumen ejecutivo del caso de negocio.
+---
 
-### Pruebas Funcionales
-- Explicación del diseño de casos de prueba.
-- Relación entre historias de usuario y pruebas.
-- Número de errores encontrados.
+## 6.3 Evidencia de Calidad
 
-### Calidad del Software
-- Demostración técnica del repositorio.
-- Organización del código.
-- Uso de herramientas de desarrollo.
+- Organización del repositorio.
+- Evidencia de pruebas realizadas.
+- Relación entre historias de usuario, pruebas y errores detectados.
