@@ -1,14 +1,7 @@
 # Entregables – Sprint 1
 
-Este documento describe **qué debe entregarse en cada sección** del Sprint 1.  
-No contiene las respuestas, solo los elementos que deben desarrollarse.
-
 ---
-
-# 1. Caso de Negocio
-
-En esta sección se debe documentar la información básica del negocio y su contexto.
-
+#1 Sección 1. Descripción del negocio
 ## 1.1 Descripción del Negocio
 
 En esta sección se debe entregar:
