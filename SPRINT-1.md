@@ -19,6 +19,7 @@ Brindar servicios de laboratorio clínico confiables y accesibles mediante el us
 ## 1.3 Visión
 
 Ser un laboratorio clínico reconocido por la implementación de soluciones tecnológicas innovadoras que mejoren la experiencia del paciente, fortalezcan la gestión de los procesos clínicos y contribuyan a la transformación digital de los servicios de salud, ofreciendo un acceso más eficiente, claro y moderno a la información médica.
+
 ---
 
 # 2. Análisis del Mercado
