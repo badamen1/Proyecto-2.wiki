@@ -4,34 +4,21 @@
 # Sección 1. Descripción del negocio
 ## 1.1 Descripción del Negocio
 
-En esta sección se debe entregar:
+Este proyecto se lleva a cabo en un laboratorio clínico que brinda servicios de diagnóstico médico por medio de pruebas realizadas a pacientes individuales y organizaciones sanitarias. El laboratorio enfrenta dificultades en la manera de gestionar y comunicar información en este momento. Esto se debe a que solo proporciona resultados impresos y no tiene una plataforma web que facilite a los usuarios el acceso a su información, la consulta de servicios o el conocimiento de requisitos previos.
 
-- Una explicación general del negocio o institución analizada.
-- Descripción del contexto actual del laboratorio o servicio.
-- Identificación del problema principal que existe actualmente.
-- Explicación general de la solución tecnológica que se propone.
-- Relación entre el problema identificado y el sistema web que se desarrollará.
+Esta situación plantea problemas para los pacientes, que no obtienen la guía necesaria antes de sus pruebas ni comprenden claramente sus resultados. La creación de una aplicación web que centralice la información del laboratorio, simplifique el acceso digital a los resultados y ofrezca apoyo al paciente a lo largo de todo el proceso se sugiere como solución; de esta manera, la experiencia del usuario y la eficiencia del servicio mejorarán.
 
 ---
 
 ## 1.2 Misión
 
-En esta sección se debe entregar:
-
-- Definición del propósito del negocio.
-- Explicación del valor que el negocio ofrece a sus usuarios o clientes.
-- Relación entre la misión del negocio y el uso de la solución tecnológica.
+Brindar servicios de laboratorio clínico confiables y accesibles mediante el uso de herramientas digitales que faciliten la comunicación con los pacientes, optimicen la gestión de la información clínica y permitan el acceso oportuno y seguro a los resultados y servicios del laboratorio.
 
 ---
 
 ## 1.3 Visión
 
-En esta sección se debe entregar:
-
-- Proyección futura del negocio o laboratorio.
-- Objetivos a largo plazo.
-- Cómo la solución tecnológica contribuye a alcanzar esa visión.
-
+Ser un laboratorio clínico reconocido por la implementación de soluciones tecnológicas innovadoras que mejoren la experiencia del paciente, fortalezcan la gestión de los procesos clínicos y contribuyan a la transformación digital de los servicios de salud, ofreciendo un acceso más eficiente, claro y moderno a la información médica.
 ---
 
 # 2. Análisis del Mercado
