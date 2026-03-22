@@ -29,6 +29,7 @@ Ser un laboratorio clínico reconocido por la implementación de soluciones tecn
 Se llevó a cabo un estudio de plataformas en línea de laboratorios clínicos que, en la actualidad, brindan servicios de consulta de resultados e información sobre pruebas médicas para descubrir oportunidades de mejora y diferenciación con el propósito de desarrollar la solución propuesta.
 
 BIOREFERENCIA, SYNLAB y CENTROLAB son algunas de las plataformas que se han examinado. A pesar de que estas soluciones posibilitan la consulta de resultados clínicos y ofrecen estructuras funcionales consolidadas, muestran limitaciones significativas. Este análisis hace posible reconocer una oportunidad evidente para crear una solución que no solo permita consultar los resultados, sino también guiar al paciente antes y después de sus exámenes, lo cual incrementaría la accesibilidad, la claridad de la información y el nivel de satisfacción del usuario.
+
 ---
 
 ## 2.2 Segmentación del Mercado
