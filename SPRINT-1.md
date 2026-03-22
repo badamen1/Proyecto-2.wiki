@@ -1,7 +1,7 @@
 # Entregables – Sprint 1
 
 ---
-# 1 Sección 1. Descripción del negocio
+# Sección 1. Descripción del negocio
 ## 1.1 Descripción del Negocio
 
 En esta sección se debe entregar:
