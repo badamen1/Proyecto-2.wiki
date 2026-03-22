@@ -22,71 +22,48 @@ Ser un laboratorio clínico reconocido por la implementación de soluciones tecn
 
 ---
 
-# 2. Análisis del Mercado
-
-Esta sección busca entender el entorno del negocio y los posibles usuarios del sistema.
+# Sección 2. Análisis del Mercado
 
 ## 2.1 Investigación de Mercado
 
-En esta sección se debe entregar:
+Se llevó a cabo un estudio de plataformas en línea de laboratorios clínicos que, en la actualidad, brindan servicios de consulta de resultados e información sobre pruebas médicas para descubrir oportunidades de mejora y diferenciación con el propósito de desarrollar la solución propuesta.
 
-- Investigación de plataformas o servicios similares.
-- Comparación entre diferentes soluciones existentes.
-- Identificación de fortalezas y debilidades de esas soluciones.
-- Referencias o enlaces de las fuentes consultadas.
-
+BIOREFERENCIA, SYNLAB y CENTROLAB son algunas de las plataformas que se han examinado. A pesar de que estas soluciones posibilitan la consulta de resultados clínicos y ofrecen estructuras funcionales consolidadas, muestran limitaciones significativas. Este análisis hace posible reconocer una oportunidad evidente para crear una solución que no solo permita consultar los resultados, sino también guiar al paciente antes y después de sus exámenes, lo cual incrementaría la accesibilidad, la claridad de la información y el nivel de satisfacción del usuario.
 ---
 
 ## 2.2 Segmentación del Mercado
 
-En esta sección se debe entregar:
+El sistema que se propone está orientado a una variedad de usuarios que utilizan los servicios del laboratorio clínico, los cuales pueden dividirse en tres segmentos principales.
 
-- Identificación de los distintos tipos de usuarios del sistema.
-- Clasificación de los usuarios según sus características o necesidades.
-- Explicación de por qué estos segmentos son relevantes para la solución propuesta.
+Primeramente, están los pacientes, que necesitan datos precisos acerca de las pruebas, asesoramiento sobre cómo prepararse y acceso a sus resultados clínicos. En segundo lugar, el equipo del laboratorio que se ocupa de la administración de pacientes, el registro de las muestras y la verificación de los resultados. Por último, se incorporan las compañías que envían pacientes al laboratorio, como clínicas u otras entidades sanitarias, y que necesitan acceder a la situación de las órdenes médicas y a sus resultados.
 
 ---
 
 ## 2.3 Clientes Objetivo
 
-En esta sección se debe entregar:
+Los pacientes que necesitan hacerse exámenes clínicos y acceder a los resultados de manera clara, rápida y sin tener que moverse físicamente constituyen el objetivo principal del sistema. Estos usuarios a menudo tienen problemas para entender los requisitos previos de las pruebas y la información que se encuentra en los resultados, lo cual produce incertidumbre y dependencia del personal de laboratorio.
 
-- Identificación del usuario principal del sistema.
-- Descripción del perfil de estos usuarios.
-- Problemas o necesidades que enfrentan actualmente.
-- Explicación de cómo la solución propuesta responde a esas necesidades.
+Además, el sistema tiene como objetivo ayudar al personal del laboratorio mediante la simplificación de la administración de pacientes, la sistematización de los datos clínicos y la publicación de resultados. Se tienen en cuenta las empresas que envían información, como usuarios secundarios, al necesitar acceder a los resultados de los pacientes vinculados y consultar el estado de las órdenes médicas.
 
 ---
 
-# 3. Producto o Servicio
-
-Esta sección describe la solución tecnológica que se desarrollará.
+# Sección 3. Producto o Servicio
 
 ## 3.1 Descripción del Producto o Servicio
+La solución sugerida es la creación de una aplicación web para un laboratorio clínico, con el propósito de optimizar la gestión de datos y la comunicación con los usuarios. Los pacientes podrán obtener información precisa sobre los servicios que se ofrecen, informarse acerca de las exigencias para prepararse para los exámenes y revisar sus resultados clínicos en un formato digital, sin necesidad de desplazamientos presenciales.
 
-En esta sección se debe entregar:
-
-- Descripción general de la aplicación web propuesta.
-- Explicación de las funcionalidades principales del sistema.
-- Identificación de los tipos de usuarios que interactuarán con la plataforma.
-- Explicación de cómo el sistema mejora o optimiza los procesos actuales.
+Además, el sistema incorporará funciones dirigidas al personal del laboratorio, tales como la administración de pacientes, el registro de prescripciones médicas y la divulgación segura de resultados clínicos. La plataforma incluirá además herramientas de soporte al usuario, como un chat inteligente que ayude a entender los resultados y a orientarse antes de los exámenes, lo que contribuirá a mejorar la experiencia general del paciente.
 
 ---
 
 ## 3.2 Propuesta de Valor
+La propuesta de valor de la solución es proporcionar a los usuarios del laboratorio clínico una experiencia más clara, eficaz y accesible, por medio de la digitalización de procedimientos e incluyendo herramientas que sirvan como soporte.
 
-En esta sección se debe entregar:
-
-- Beneficios principales de la solución.
-- Características que diferencian la plataforma de otras soluciones similares.
-- Explicación de cómo el sistema resuelve los problemas identificados.
-- Valor que aporta el sistema a los usuarios.
+Esta solución, a diferencia de otras plataformas existentes, brinda la posibilidad de consultar los resultados y también acompaña al paciente durante todo el proceso: desde la preparación previa hasta el análisis general de los resultados, esto significa que el usuario tiene una mejor comprensión, que la dependencia de los trámites presenciales es más baja y que la comunicación entre el laboratorio y el paciente se optimiza. En conjunto, la plataforma aporta valor al mejorar la accesibilidad a la información, optimizar los procesos internos del laboratorio y ofrecer un servicio más moderno y centrado en el usuario.
 
 ---
 
-# 4. Pruebas Funcionales
-
-Esta sección evidencia el proceso de validación del sistema.
+# Sección 4. Pruebas Funcionales
 
 ## 4.1 Historias de Usuario
 
@@ -137,54 +114,3 @@ Si se detectan errores durante las pruebas, se debe entregar:
 - Registro del error encontrado.
 - Descripción del problema.
 - Relación con la historia de usuario correspondiente.
-
----
-
-# 5. Desarrollo MVP V1
-
-En esta sección se evidencia el desarrollo técnico del proyecto.
-
-## 5.1 Implementación del MVP
-
-Se debe entregar:
-
-- Implementación funcional de las historias de usuario del Sprint 1.
-- Evidencia de que las funcionalidades básicas funcionan correctamente.
-
----
-
-## 5.2 Repositorio del Proyecto
-
-El repositorio debe contener:
-
-- Código fuente del proyecto.
-- Historial de commits.
-- Organización clara de archivos y carpetas.
-- Uso de control de versiones.
-
----
-
-# 6. Presentación del Sprint
-
-Durante la presentación del Sprint se debe mostrar:
-
-## 6.1 Avances del Sprint
-
-- Objetivo del Sprint.
-- Funcionalidades implementadas.
-- Avances logrados.
-
----
-
-## 6.2 Demostración del Sistema
-
-- Demostración funcional del MVP.
-- Ejecución de las funcionalidades principales.
-
----
-
-## 6.3 Evidencia de Calidad
-
-- Organización del repositorio.
-- Evidencia de pruebas realizadas.
-- Relación entre historias de usuario, pruebas y errores detectados.
