@@ -83,45 +83,28 @@ Usa esto como guía para ir completando la Wiki del proyecto.
 
 ## 5.3 Matriz RACI
 
-### ¿Qué debes hacer?
-
-- Crear una tabla donde definas quién participa en cada actividad de riesgos:
-
-Columnas:
-- Actividad
-- Product Owner (PO)
-- Scrum Master (SM)
-- Tech Lead (TL)
-- Otros (si aplica)
-
-Filas (mínimo):
-- Identificar riesgos
-- Analizar riesgos
-- Definir mitigaciones
-- Monitorear riesgos
-
-Valores:
-- R (Responsible)
-- A (Accountable)
-- C (Consulted)
-- I (Informed)
+| Actividad                         | PO | SM | TL | Equipo |
+|----------------------------------|----|----|----|--------|
+| Identificar riesgos              | A  | R  | C  | I      |
+| Analizar riesgos                 | C  | R  | A  | I      |
+| Definir estrategias de mitigación| C  | R  | A  | I      |
+| Implementar mitigaciones         | I  | C  | A  | R      |
+| Monitorear riesgos               | A  | R  | C  | I      |
 
 ---
 
 ## 5.4 Estrategias de Mitigación
 
-### ¿Qué debes hacer?
-
-- Para cada riesgo identificado:
-  - Proponer al menos una solución o estrategia
-
-- Debes asegurar:
-  - Coherencia con el riesgo
-  - Que reduzca impacto o probabilidad
-
-Ejemplo:
-- Riesgo: falla del servidor  
-- Mitigación: uso de servicios en la nube con alta disponibilidad
+| Riesgo | Estrategia de Mitigación |
+|--------|--------------------------|
+| R1     | Uso de servicios cloud con alta disponibilidad y monitoreo continuo del servidor. |
+| R2     | Implementar cifrado de datos, autenticación segura y control de accesos por roles. |
+| R3     | Incluir disclaimers obligatorios y limitar respuestas del chatbot a información educativa. |
+| R4     | Definir mecanismos de fallback y uso de servicios alternativos en caso de fallos. |
+| R5     | Implementar caché y límites de uso de la API para controlar costos. |
+| R6     | Validaciones en el sistema y revisión por parte del personal antes de publicar resultados. |
+| R7     | Diseñar interfaz intuitiva y capacitar a usuarios sobre el uso del sistema. |
+| R8     | Sanitización de entradas y uso de buenas prácticas de seguridad en backend. |
 
 ---
 
