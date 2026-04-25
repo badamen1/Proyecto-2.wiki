@@ -9,29 +9,16 @@ Usa esto como guía para ir completando la Wiki del proyecto.
 
 ## 4.1 Presupuesto Pre-Operación
 
-Debes construir una **tabla de costos iniciales del proyecto**.
-
-### ¿Qué debes hacer?
-
-- Crear una tabla con las siguientes columnas:
-  - Rubro
-  - Unidad
-  - Costo Unitario
-  - Cantidad
-  - Subtotal
-
-- Incluir mínimo estos rubros:
-  - Personal (desarrolladores, diseñadores, etc.)
-  - Equipos (computadores, servidores si aplica)
-  - Licencias (software, APIs, hosting)
-  - Activos digitales (dominio, hosting, nube)
-  - Transporte (si aplica)
-  - Registro de propiedad intelectual (opcional)
-  - Publicidad (lanzamiento)
-
-- Calcular:
-  - Subtotal por cada rubro
-  - Total general del proyecto
+| Rubro                         | Unidad        | Costo Unitario (COP) | Cantidad | Subtotal (COP) |
+|------------------------------|--------------|----------------------|----------|----------------|
+| Personal (Desarrolladores)   | Mes          | 2,000,000            | 3        | 6,000,000      |
+| Personal (Diseño UX/UI)      | Mes          | 1,500,000            | 1        | 1,500,000      |
+| Equipos (Computadores)       | Unidad       | 3,000,000            | 2        | 6,000,000      |
+| Licencias (API IA)           | Suscripción  | 200,000              | 3        | 600,000        |
+| Activos Digitales (Dominio + Hosting) | Año | 300,000              | 1        | 300,000        |
+| Transporte                   | Mes          | 100,000              | 3        | 300,000        |
+| Publicidad inicial           | Campaña      | 500,000              | 1        | 500,000        |
+| **TOTAL**                    |              |                      |          | **15,200,000** |
 
 ---
 
@@ -39,36 +26,23 @@ Debes construir una **tabla de costos iniciales del proyecto**.
 
 ### Costos Fijos
 
-Debes listar los costos que **no dependen del número de usuarios**.
-
-### ¿Qué debes hacer?
-
-- Crear una tabla con:
-  - Rubro
-  - Valor mensual
-
-- Ejemplos:
-  - Hosting
-  - Base de datos
-  - Mantenimiento
-  - Salarios (si aplica)
+| Rubro                     | Valor mensual (COP) |
+|--------------------------|---------------------|
+| Hosting (servidor web)   | 150,000             |
+| Base de datos            | 100,000             |
+| Mantenimiento del sistema| 500,000             |
+| Dominio (prorrateado)    | 25,000              |
+| **TOTAL**                | **775,000**         |
 
 ---
 
 ### Costos Variables
 
-Debes listar los costos que **dependen del uso del sistema**.
-
-### ¿Qué debes hacer?
-
-- Crear una tabla con:
-  - Rubro
-  - Valor por usuario o por uso
-
-- Ejemplos:
-  - Consumo de API (IA)
-  - Almacenamiento por usuario
-  - Envío de notificaciones
+| Rubro                         | Valor por usuario (COP) |
+|------------------------------|--------------------------|
+| Consumo API IA (chatbot)     | 200                      |
+| Almacenamiento de resultados | 100                      |
+| Notificaciones (correo/WA)   | 50                       |
 
 ---
 
