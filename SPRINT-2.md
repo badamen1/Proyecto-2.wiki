@@ -50,18 +50,18 @@ Usa esto como guía para ir completando la Wiki del proyecto.
 
 ## 5.1 Inventario de Riesgos
 
-### ¿Qué debes hacer?
+## 5.1 Inventario de Riesgos
 
-- Crear una tabla con:
-  - Código del riesgo (R1, R2, R3…)
-  - Nombre del riesgo
-  - Descripción clara
-
-- Debes incluir riesgos como:
-  - Técnicos (fallos del sistema)
-  - Seguridad (datos clínicos)
-  - Económicos (costos de APIs)
-  - Usuario (mal uso o confusión)
+| Código | Riesgo                              | Descripción |
+|--------|-------------------------------------|-------------|
+| R1     | Falla del servidor                  | Interrupción del servicio por caída del servidor o problemas de infraestructura, impidiendo el acceso a la plataforma. |
+| R2     | Filtración de datos clínicos        | Acceso no autorizado a información sensible de pacientes (resultados, datos personales). |
+| R3     | Interpretación incorrecta por IA    | El chatbot podría generar explicaciones ambiguas o mal interpretadas por el paciente. |
+| R4     | Dependencia de servicios externos   | Fallas en APIs externas (IA, WhatsApp, hosting) que afecten funcionalidades clave. |
+| R5     | Alto costo de uso de IA             | Incremento en costos operativos debido al uso intensivo de APIs de inteligencia artificial. |
+| R6     | Error humano en ingreso de datos    | El personal del laboratorio puede ingresar resultados incorrectos. |
+| R7     | Baja adopción por parte de usuarios | Pacientes o personal no utilizan la plataforma por desconocimiento o resistencia al cambio. |
+| R8     | Ataques de seguridad (inyección)    | Intentos de manipulación del sistema mediante entradas maliciosas (prompt injection, SQL injection). |
 
 ---
 
