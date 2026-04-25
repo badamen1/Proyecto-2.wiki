@@ -1,7 +1,7 @@
 # Entregables – Sprint 2
 
 ---
-# 1. Finanzas
+# Sección 1. Finanzas
 
 ## 1.1 Presupuesto Pre-Operación
 
@@ -42,7 +42,7 @@
 
 ---
 
-# 2. Riesgos
+# Sección 2. Riesgos
 
 ## 2.1 Inventario de Riesgos
 
@@ -105,7 +105,7 @@ Los riesgos más críticos están asociados a la seguridad de los datos clínico
 
 ---
 
-# 3. Protocolo de Pruebas de Usabilidad
+# Sección 3. Protocolo de Pruebas de Usabilidad
 
 ⚠️ IMPORTANTE: Solo se planea, NO se ejecuta.
 
@@ -147,7 +147,7 @@ Debes asegurarte:
 
 ---
 
-# 4. Pruebas Automáticas de Software
+# Sección 4. Pruebas Automáticas de Software
 
 ## 4.1 Estrategia de Pruebas
 
