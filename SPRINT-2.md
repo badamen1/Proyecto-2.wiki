@@ -79,6 +79,10 @@ Usa esto como guía para ir completando la Wiki del proyecto.
 | R6     | Posible     | Crítico       | Alto            |
 | R7     | Posible     | Moderado      | Moderado        |
 | R8     | Poco probable | Crítico     | Alto            |
+
+La mayoría de los riesgos identificados se clasifican como moderados, lo que indica que aunque pueden afectar el sistema, existen estrategias viables para su mitigación.
+
+Los riesgos más críticos están asociados a la seguridad de los datos clínicos y la disponibilidad del sistema, los cuales requieren especial atención debido a su impacto en la confianza del usuario y el cumplimiento normativo.
 ---
 
 ## 5.3 Matriz RACI
