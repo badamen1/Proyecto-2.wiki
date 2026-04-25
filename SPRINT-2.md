@@ -106,44 +106,53 @@ Los riesgos más críticos están asociados a la seguridad de los datos clínico
 ---
 
 # Sección 3. Protocolo de Pruebas de Usabilidad
-
-⚠️ IMPORTANTE: Solo se planea, NO se ejecuta.
-
 ---
 
 ## 3.1 Tareas
+Las siguientes tareas representan acciones reales que un usuario final (paciente) realizaría dentro de la plataforma:
 
-### ¿Qué debes hacer?
-
-- Definir tareas que realizará el usuario en la prueba
-
-Ejemplos:
-- Consultar un resultado
-- Buscar un examen
-- Usar el chatbot
-
-Debes asegurarte:
-- Que sean claras
-- Que representen acciones reales del usuario
-
+1. Registrarse e iniciar sesión en la plataforma.
+2. Navegar por el catálogo de servicios clínicos.
+3. Buscar un examen específico utilizando el buscador.
+4. Consultar los requisitos de preparación de un examen usando el chat.
+5. Agendar una cita a través del flujo guiado.
+6. Acceder al módulo de resultados clínicos.
+7. Consultar un resultado específico.
+8. Descargar el resultado en formato PDF.
+9. Utilizar el chatbot para entender un resultado clínico.
+10. Identificar si un valor está fuera del rango normal.
 ---
 
 ## 3.2 Hipótesis y Preguntas
 
-### ¿Qué debes hacer?
+### Hipótesis
 
-- Definir hipótesis, por ejemplo:
-  - “El usuario podrá consultar sus resultados sin ayuda”
+- H1: Los usuarios podrán consultar sus resultados clínicos sin necesidad de ayuda externa.
+- H2: Los usuarios comprenderán la explicación de los resultados proporcionada por el chatbot.
+- H3: Los usuarios podrán encontrar fácilmente los requisitos de preparación para un examen.
+- H4: El flujo de agendamiento será intuitivo y no generará confusión.
+- H5: La navegación general del sistema será clara y eficiente.
 
-- Definir preguntas de investigación:
-  - ¿El usuario entiende los resultados?
-  - ¿Encuentra fácilmente la información?
+---
 
-- Definir métricas:
-  - Tiempo de ejecución
-  - Errores
-  - Tasa de éxito
-  - Satisfacción
+### Preguntas de Investigación
+
+- ¿El usuario logra completar las tareas sin ayuda?
+- ¿Cuánto tiempo tarda en consultar un resultado?
+- ¿El usuario entiende la información presentada?
+- ¿El usuario logra identificar valores fuera de rango?
+- ¿El usuario considera útil el chatbot?
+- ¿Se presentan errores o confusión durante la navegación?
+
+---
+
+### Métricas de Evaluación
+
+- Tiempo promedio por tarea (en segundos)
+- Tasa de éxito (% de tareas completadas)
+- Número de errores por tarea
+- Nivel de satisfacción del usuario (escala 1 a 5)
+- Número de veces que el usuario solicita ayuda
 
 ---
 
@@ -151,44 +160,60 @@ Debes asegurarte:
 
 ## 4.1 Estrategia de Pruebas
 
-### ¿Qué debes hacer?
-
-- Crear una tabla con:
-
-Columnas:
-- Funcionalidad
-- Tipo de prueba
-- Justificación
+| Funcionalidad                         | Tipo de Prueba | Justificación |
+|--------------------------------------|----------------|---------------|
+| Autenticación de usuarios (login)    | Integración    | Permite validar la correcta comunicación entre frontend, backend y base de datos. |
+| Registro de pacientes                | Unitarias      | Se validan reglas específicas como campos obligatorios y formato de datos. |
+| Consulta de resultados clínicos      | E2E            | Se evalúa el flujo completo desde login hasta visualización del resultado. |
+| Descarga de resultados en PDF        | Integración    | Verifica la correcta generación y entrega del archivo. |
+| Chatbot de preparación de exámenes   | Escenarios     | Permite validar distintos tipos de entradas del usuario (lenguaje natural). |
+| Chatbot de interpretación            | Escenarios     | Evalúa respuestas ante distintos valores (normal, alto, bajo). |
+| Agendamiento de citas                | E2E            | Valida el flujo completo desde selección hasta redirección a sistema externo. |
+| Filtros de búsqueda de exámenes      | Unitarias      | Verifica que los filtros funcionen correctamente de forma independiente. |
 
 ---
 
 ## 4.2 Cobertura de Pruebas
 
-Debes asegurar:
+Cada funcionalidad del sistema cuenta con al menos dos tipos de pruebas:
 
-- Cada funcionalidad tenga mínimo:
-  - 1 prueba de camino feliz (happy path)
-  - 1 prueba de error o alternativa
+- **Camino feliz (Happy Path):** valida el funcionamiento correcto del sistema bajo condiciones normales.
+- **Flujos alternativos o de error:** valida el comportamiento ante entradas incorrectas, fallos o condiciones no esperadas.
 
+Ejemplos:
+
+- Login:
+  - Correcto: usuario inicia sesión exitosamente.
+  - Error: credenciales incorrectas.
+
+- Consulta de resultados:
+  - Correcto: paciente visualiza sus resultados.
+  - Error: usuario sin permisos intenta acceder.
+
+- Chatbot:
+  - Correcto: reconoce examen y responde adecuadamente.
+  - Error: no reconoce el examen y sugiere alternativas.
 ---
 
 ## 4.3 Tipos de Prueba que puedes usar
 
-- Unitarias (funciones)
-- Integración (componentes)
-- E2E (flujo completo)
-- Performance
-- Escenarios
+- **Unitarias:** validan funciones individuales del sistema.
+- **Integración:** verifican la interacción entre componentes.
+- **E2E (End-to-End):** prueban flujos completos del sistema.
+- **Escenarios:** evalúan comportamientos del sistema ante diferentes entradas del usuario.
 
 ---
 
 ## 4.4 Coherencia con HU
 
-Debes garantizar:
+Las pruebas automáticas definidas están directamente relacionadas con las historias de usuario del Sprint 1, asegurando que cada funcionalidad implementada sea validada de acuerdo con sus criterios de aceptación.
 
-- Que las pruebas automáticas:
-  - Estén relacionadas con historias de usuario
-  - Coincidan con criterios de aceptación
-  - Complementen las pruebas manuales
+De esta forma, se garantiza la trazabilidad entre:
+- Historia de usuario
+- Criterios de aceptación
+- Casos de prueba manuales
+- Pruebas automáticas
+
+Las pruebas automáticas complementan las pruebas manuales, permitiendo validar aspectos técnicos del sistema, mientras que las pruebas manuales se enfocan en la experiencia del usuario.
 
 ---
