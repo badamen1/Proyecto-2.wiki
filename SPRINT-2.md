@@ -67,18 +67,18 @@ Usa esto como guía para ir completando la Wiki del proyecto.
 
 ## 5.2 Matriz de Probabilidad e Impacto
 
-### ¿Qué debes hacer?
+## 5.2 Matriz de Probabilidad e Impacto
 
-- Clasificar cada riesgo según:
-  - Probabilidad (Raro, Poco probable, Posible, Muy probable, Seguro)
-  - Impacto (Despreciable, Marginal, Moderado, Crítico, Catastrófico)
-
-- Ubicar cada riesgo en la matriz.
-
-💡 Puedes hacerlo:
-- Como tabla
-- O como imagen (recomendado)
-
+| Riesgo | Probabilidad | Impacto       | Nivel de Riesgo |
+|--------|-------------|--------------|-----------------|
+| R1     | Posible     | Crítico       | Alto            |
+| R2     | Poco probable | Catastrófico | Alto            |
+| R3     | Posible     | Moderado      | Moderado        |
+| R4     | Posible     | Moderado      | Moderado        |
+| R5     | Muy probable| Moderado      | Alto            |
+| R6     | Posible     | Crítico       | Alto            |
+| R7     | Posible     | Moderado      | Moderado        |
+| R8     | Poco probable | Crítico     | Alto            |
 ---
 
 ## 5.3 Matriz RACI
