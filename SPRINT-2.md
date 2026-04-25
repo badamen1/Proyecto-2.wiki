@@ -1,13 +1,6 @@
-# Checklist de Entregables – Sprint 2
+# 1. Finanzas
 
-Este documento describe **qué debes hacer en cada sección** del Sprint 2.  
-Usa esto como guía para ir completando la Wiki del proyecto.
-
----
-
-# 4. Finanzas
-
-## 4.1 Presupuesto Pre-Operación
+## 1.1 Presupuesto Pre-Operación
 
 | Rubro                         | Unidad        | Costo Unitario (COP) | Cantidad | Subtotal (COP) |
 |------------------------------|--------------|----------------------|----------|----------------|
@@ -22,7 +15,7 @@ Usa esto como guía para ir completando la Wiki del proyecto.
 
 ---
 
-## 4.2 Presupuesto de la Operación
+## 1.2 Presupuesto de la Operación
 
 ### Costos Fijos
 
@@ -46,11 +39,9 @@ Usa esto como guía para ir completando la Wiki del proyecto.
 
 ---
 
-# 5. Riesgos
+# 2. Riesgos
 
-## 5.1 Inventario de Riesgos
-
-## 5.1 Inventario de Riesgos
+## 2.1 Inventario de Riesgos
 
 | Código | Riesgo                              | Descripción |
 |--------|-------------------------------------|-------------|
@@ -65,9 +56,7 @@ Usa esto como guía para ir completando la Wiki del proyecto.
 
 ---
 
-## 5.2 Matriz de Probabilidad e Impacto
-
-## 5.2 Matriz de Probabilidad e Impacto
+## 2.2 Matriz de Probabilidad e Impacto
 
 | Riesgo | Probabilidad | Impacto       | Nivel de Riesgo |
 |--------|-------------|--------------|-----------------|
@@ -86,7 +75,7 @@ Los riesgos más críticos están asociados a la seguridad de los datos clínico
 
 ---
 
-## 5.3 Matriz RACI
+## 2.3 Matriz RACI
 
 | Actividad                         | PO | SM | TL | Equipo |
 |----------------------------------|----|----|----|--------|
@@ -98,7 +87,7 @@ Los riesgos más críticos están asociados a la seguridad de los datos clínico
 
 ---
 
-## 5.4 Estrategias de Mitigación
+## 2.4 Estrategias de Mitigación
 
 | Riesgo | Estrategia de Mitigación |
 |--------|--------------------------|
@@ -113,13 +102,13 @@ Los riesgos más críticos están asociados a la seguridad de los datos clínico
 
 ---
 
-# 6. Protocolo de Pruebas de Usabilidad
+# 3. Protocolo de Pruebas de Usabilidad
 
 ⚠️ IMPORTANTE: Solo se planea, NO se ejecuta.
 
 ---
 
-## 6.1 Tareas
+## 3.1 Tareas
 
 ### ¿Qué debes hacer?
 
@@ -136,7 +125,7 @@ Debes asegurarte:
 
 ---
 
-## 6.2 Hipótesis y Preguntas
+## 3.2 Hipótesis y Preguntas
 
 ### ¿Qué debes hacer?
 
@@ -155,9 +144,9 @@ Debes asegurarte:
 
 ---
 
-# 7. Pruebas Automáticas de Software
+# 4. Pruebas Automáticas de Software
 
-## 7.1 Estrategia de Pruebas
+## 4.1 Estrategia de Pruebas
 
 ### ¿Qué debes hacer?
 
@@ -170,7 +159,7 @@ Columnas:
 
 ---
 
-## 7.2 Cobertura de Pruebas
+## 4.2 Cobertura de Pruebas
 
 Debes asegurar:
 
@@ -180,7 +169,7 @@ Debes asegurar:
 
 ---
 
-## 7.3 Tipos de Prueba que puedes usar
+## 4.3 Tipos de Prueba que puedes usar
 
 - Unitarias (funciones)
 - Integración (componentes)
@@ -190,7 +179,7 @@ Debes asegurar:
 
 ---
 
-## 7.4 Coherencia con HU
+## 4.4 Coherencia con HU
 
 Debes garantizar:
 
