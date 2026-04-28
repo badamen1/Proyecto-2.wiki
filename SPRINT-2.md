@@ -7,14 +7,13 @@
 
 | Rubro                         | Unidad        | Costo Unitario (COP) | Cantidad | Subtotal (COP) |
 |------------------------------|--------------|----------------------|----------|----------------|
-| Personal (Desarrolladores)   | Mes          | 2,000,000            | 3        | 6,000,000      |
-| Personal (Diseño UX/UI)      | Mes          | 1,500,000            | 1        | 1,500,000      |
+| Personal (Desarrolladores)   | Mes          | 2,000,000            | 2        | 4,000,000      |
 | Equipos (Computadores)       | Unidad       | 3,000,000            | 2        | 6,000,000      |
-| Licencias (API IA)           | Suscripción  | 200,000              | 3        | 600,000        |
+| Licencias (API IA)           | Suscripción  | 200,000              | 2        | 400,000        |
 | Activos Digitales (Dominio + Hosting) | Año | 300,000              | 1        | 300,000        |
-| Transporte                   | Mes          | 100,000              | 3        | 300,000        |
+| Transporte                   | Mes          | 100,000              | 2        | 200,000        |
 | Publicidad inicial           | Campaña      | 500,000              | 1        | 500,000        |
-| **TOTAL**                    |              |                      |          | **15,200,000** |
+| **TOTAL**                    |              |                      |          | **11,400,000** |
 
 ---
 
