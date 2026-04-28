@@ -97,15 +97,20 @@ La mayoría de los riesgos identificados se clasifican como moderados, lo que in
 
 ## 2.3 Matriz RACI
 
-La matriz RACI permite definir las responsabilidades de cada rol dentro del proceso de gestión de riesgos.
+La matriz RACI define el nivel de responsabilidad de cada rol dentro de las actividades de gestión de riesgos:
 
-| Actividad                         | PO | SM | TL | Equipo |
-|----------------------------------|----|----|----|--------|
-| Identificar riesgos              | A  | R  | C  | I      |
-| Analizar riesgos                 | C  | R  | A  | I      |
-| Definir estrategias de mitigación| C  | R  | A  | I      |
-| Implementar mitigaciones         | I  | C  | A  | R      |
-| Monitorear riesgos               | A  | R  | C  | I      |
+- **R (Responsible):** Responsable directo de ejecutar la tarea.
+- **A (Accountable):** Responsable final que aprueba y responde por la tarea.
+- **C (Consulted):** Persona que debe ser consultada antes de tomar decisiones.
+- **I (Informed):** Persona que debe ser informada sobre el progreso o resultados.
+
+| Actividad | PO | SM | TL | Equipo |
+|----------|----|----|----|--------|
+| Identificar riesgos | A | R | C | I |
+| Analizar riesgos | C | R | A | I |
+| Definir estrategias de mitigación | C | R | A | I |
+| Implementar mitigaciones | I | C | A | R |
+| Monitorear riesgos | A | R | C | I |
 
 ---
 
