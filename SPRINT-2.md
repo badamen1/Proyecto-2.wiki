@@ -224,6 +224,7 @@ Esto garantiza una validación completa del comportamiento del sistema.
 - E2E
 - Escenarios
 
+
 ---
 
 ## 4.4 Coherencia con HU
