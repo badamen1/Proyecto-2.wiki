@@ -262,5 +262,5 @@ Las pruebas están alineadas con las historias de usuario, asegurando trazabilid
 Esto permite validar tanto aspectos técnicos como la experiencia del usuario.
 ---
 <img width="757" height="591" alt="image" src="https://github.com/user-attachments/assets/abbd5d63-4e12-41c3-b64f-1b473187dbb6" />
-
+Reunión con cliente
 ---
