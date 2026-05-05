@@ -51,6 +51,8 @@ Los costos variables dependen directamente del uso del sistema, es decir, del n�
 | Almacenamiento de resultados | 100                      |
 | Notificaciones (correo/WA)   | 50                       |
 
+<img width="969" height="654" alt="image" src="https://github.com/user-attachments/assets/8a400559-9226-4c16-b3a2-4b86b638258c" />
+
 ---
 
 # Sección 2. Riesgos
@@ -204,6 +206,8 @@ Esta sección describe la estrategia de pruebas automáticas para garantizar la 
 | Agendamiento                         | E2E            | Validar flujo completo. |
 | Filtros de búsqueda                  | Unitarias      | Validar funcionamiento individual. |
 
+<img width="1600" height="858" alt="WhatsApp Image 2026-05-02 at 1 39 51 PM" src="https://github.com/user-attachments/assets/1ada94b7-1371-4961-b770-5f6b3db68308" />
+
 ---
 
 ## 4.2 Cobertura de Pruebas
@@ -224,6 +228,25 @@ Esto garantiza una validación completa del comportamiento del sistema.
 - E2E
 - Escenarios
 
+<img width="1048" height="554" alt="image" src="https://github.com/user-attachments/assets/5534af70-ea88-44f0-9cd0-f6ed38ec4087" />
+¿Que hace?
+mockea el cursor SQL de FASIL y requests.get 
+Esta relacionado con la Epica de Gestion de usuarios,pacientes,resultados clínicos
+
+<img width="1050" height="554" alt="image" src="https://github.com/user-attachments/assets/95437619-53da-44a3-b73f-e204144dc9b1" />
+| Clase | ¿Qué hace? / ¿Qué integra? |
+|--------|-----------------------------|
+| `AuthTests` | Login JWT: endpoint → view → DB → respuesta |
+| `OTPTests` | Flujo OTP: request → cache → verify → JWT |
+| `RoleManagementTests` | Permisos: rol admin vs paciente vs anónimo |
+| `PacienteRegisterTests` | Registro: endpoint → serializer → `User` en DB |
+| `ResultadoPacienteUserTests` | Registro: endpoint → serializer → `User` en DB |
+| `ResultadoListPacienteUserTests` | `GET /api/resultados/` → DB → respuesta filtrada |
+| `ResultadoListUnificadoTests` | `GET /api/resultados/` mezclando BD + FASIL (mockeado) |
+| `ResultadoPDFFasilTests` | `GET /api/resultados/fasil-x/pdf/` → view → FASIL (mockeado) |
+
+<img width="1047" height="557" alt="image" src="https://github.com/user-attachments/assets/3dde2811-e137-4d08-aa2f-16a2ed77f410" />
+TEST DE CADA COMPONENTES DEL FRONTEND
 
 ---
 
