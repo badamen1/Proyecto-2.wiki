@@ -2,11 +2,11 @@
 
 ---
 
-# Sección 6. Viabilidad del Proyecto
+# Sección 1. Viabilidad del Proyecto
 
 ---
 
-## 6.1 Análisis de Viabilidad
+## 1.1 Análisis de Viabilidad
 La factibilidad técnica del proyecto es alta, pues la solución que se propone emplea tecnologías bien conocidas y de fácil acceso para el desarrollo web contemporáneo. Asimismo, la arquitectura propuesta posibilita el mantenimiento, la seguridad y la escalabilidad, lo que asegura que se pueda aplicar de forma segura y estable funciones como la gestión de resultados clínicos, el chatbot inteligente y la autenticación.
 
 La propuesta es viable desde la perspectiva operativa, ya que trata directamente problemas reales detectados en el laboratorio clínico. Los pacientes, en la actualidad, obtienen resultados impresos, tienen escasa información acerca de los exámenes y no disponen de un canal digital único para comunicarse con el laboratorio. 
@@ -14,7 +14,7 @@ La propuesta es viable desde la perspectiva operativa, ya que trata directamente
 La plataforma optimiza la experiencia del usuario al facilitar el acceso a información clínica desde cualquier sitio, la programación de citas, el seguimiento mediante inteligencia artificial y la consulta de resultados. El estudio financiero que se llevó a cabo también muestra que los costos de desarrollo y operación son administrables para la primera versión del producto, particularmente teniendo en cuenta el efecto positivo en términos de organización, modernización y cuidado del paciente.
 ---
 
-## 6.2 Conclusión del Caso de Negocio
+## 1.2 Conclusión del Caso de Negocio
 El desarrollo de la plataforma web para el laboratorio clínico es una solución innovadora y en sintonía con las exigencias contemporáneas de digitalización en el ámbito sanitario. La propuesta no solo unifica procedimientos que ahora son dispersos o manuales, sino que también optimiza de manera importante la experiencia del paciente a través de funciones inteligentes centradas en la accesibilidad, el entendimiento de los resultados y la orientación clínica básica. 
 
 En última instancia, el análisis efectuado durante el caso de negocio posibilita determinar que el proyecto es factible desde un punto de vista técnico, operativo y económico en una primera fase de implementación. Los riesgos detectados tienen estrategias de mitigación definidas y los costos previstos son congruentes con el alcance del MVP creado. Asimismo, las pruebas de usabilidad y la estrategia de calidad propuesta mejoran la probabilidad de brindar una solución que sea escalable, intuitiva y funcional. 
@@ -22,16 +22,11 @@ En última instancia, el análisis efectuado durante el caso de negocio posibili
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/5705a994-8211-4cb6-9ef8-7ae03e4ec915" />
 
 ---
-
-# Resultados de Pruebas de Usabilidad
-
-En esta sección se deben documentar las pruebas de usabilidad realizadas con usuarios reales utilizando el sistema.
-
-El objetivo es demostrar que la plataforma es intuitiva, funcional y comprensible para los usuarios finales.
+# Sección 2. Resultados de Pruebas de Usabilidad
 
 ---
 
-## 7.1 Ejecución de las Pruebas
+## 2.1 Ejecución de las Pruebas
 
 Aquí deben explicar cómo realizaron las pruebas de usabilidad.
 
@@ -60,7 +55,7 @@ Aquí deben explicar cómo realizaron las pruebas de usabilidad.
 
 ---
 
-## 7.2 Tareas Ejecutadas
+## 2.2 Tareas Ejecutadas
 
 Deben mostrar las tareas que los usuarios realizaron durante la prueba.
 
@@ -76,7 +71,7 @@ Deben mostrar las tareas que los usuarios realizaron durante la prueba.
 
 ---
 
-## 7.3 Resultados Obtenidos
+## 2.3 Resultados Obtenidos
 
 En esta sección deben mostrar la información recopilada durante las pruebas.
 
@@ -91,7 +86,7 @@ En esta sección deben mostrar la información recopilada durante las pruebas.
 
 ---
 
-## 7.4 Análisis de Resultados
+## 2.4 Análisis de Resultados
 
 Aquí deben interpretar la información obtenida en las pruebas.
 
@@ -105,7 +100,7 @@ Aquí deben interpretar la información obtenida en las pruebas.
 
 ---
 
-## 7.5 Mejoras Aplicadas o Planeadas
+## 2.5 Mejoras Aplicadas o Planeadas
 
 Deben explicar qué cambios realizaron o planean realizar después de las pruebas.
 
@@ -124,89 +119,19 @@ Deben explicar qué cambios realizaron o planean realizar después de las prueba
 
 ---
 
-# Manual de Usuario
+# Seccion 8. Manual de Usuario
+<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/87baf519-8d4c-4ec0-9586-357f5a1866e8" />
 
-En esta sección deben documentar cómo utilizar la aplicación para cada tipo de usuario.
-
-El manual debe ser claro, visual y fácil de entender.
 
 ---
 
-## 8.1 Tipo de Manual
-
-Primero deben explicar el formato que eligieron para el manual.
-
-### Opciones
-
-- Documento PDF.
-- Video tutorial.
-- Guía integrada en la aplicación.
-- Presentación interactiva.
-
----
-
-## 8.2 Guía de Uso
-
-Aquí deben explicar paso a paso cómo utilizar el sistema.
-
-### ¿Qué deben incluir?
-
-### Paciente
-
-- Registro e inicio de sesión.
-- Consulta de exámenes.
-- Descarga de resultados.
-- Uso del chatbot.
-- Agendamiento.
-
-### Personal del Laboratorio
-
-- Registro de pacientes.
-- Gestión de órdenes.
-- Publicación de resultados.
-- Gestión de citas.
-
-### Empresa Remitente
-
-- Consulta de órdenes.
-- Consulta de resultados.
-
----
-
-## 8.3 Elementos Visuales
-
-El manual debe incluir ayudas visuales.
-
-### ¿Qué deben agregar?
-
-- Capturas de pantalla.
-- Diagramas.
-- Flechas explicativas.
-- Ejemplos.
-- Indicaciones visuales.
-
----
-
-## 8.4 Evidencia del Manual
-
-Deben adjuntar evidencia del manual final.
-
-### Ejemplos
-
-- Link del video.
-- PDF.
-- Capturas.
-- Link a la guía.
-
----
-
-# Despliegue de la Aplicación
+# Seccion 3. Despliegue de la Aplicación
 
 En esta sección deben demostrar que la aplicación se encuentra desplegada y accesible desde internet.
 
 ---
 
-## 9.1 Despliegue
+## 3.1 Despliegue
 
 Aquí deben explicar dónde y cómo desplegaron la aplicación.
 
@@ -233,7 +158,7 @@ Aquí deben explicar dónde y cómo desplegaron la aplicación.
 
 ---
 
-## 9.2 Accesibilidad
+## 3.2 Accesibilidad
 
 Deben demostrar que la aplicación funciona públicamente.
 
@@ -245,7 +170,7 @@ Deben demostrar que la aplicación funciona públicamente.
 
 ---
 
-## 9.3 Documentación del Despliegue
+## 3.3 Documentación del Despliegue
 
 En esta sección deben documentar el proceso técnico de despliegue.
 
@@ -259,7 +184,7 @@ En esta sección deben documentar el proceso técnico de despliegue.
 
 ---
 
-## 9.4 README y Wiki
+## 3.4 README y Wiki
 
 Finalmente deben actualizar la documentación principal del proyecto.
 
