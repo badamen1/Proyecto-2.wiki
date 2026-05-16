@@ -7,58 +7,19 @@
 ---
 
 ## 6.1 Análisis de Viabilidad
+La factibilidad técnica del proyecto es alta, pues la solución que se propone emplea tecnologías bien conocidas y de fácil acceso para el desarrollo web contemporáneo. Asimismo, la arquitectura propuesta posibilita el mantenimiento, la seguridad y la escalabilidad, lo que asegura que se pueda aplicar de forma segura y estable funciones como la gestión de resultados clínicos, el chatbot inteligente y la autenticación.
 
-En este apartado se debe explicar por qué el proyecto es viable y cuáles son los factores que respaldan su implementación.
+La propuesta es viable desde la perspectiva operativa, ya que trata directamente problemas reales detectados en el laboratorio clínico. Los pacientes, en la actualidad, obtienen resultados impresos, tienen escasa información acerca de los exámenes y no disponen de un canal digital único para comunicarse con el laboratorio. 
 
-### ¿Qué deben incluir?
-
-- Explicación de la viabilidad técnica:
-  - Tecnologías que utilizarán.
-  - Frameworks, librerías y herramientas.
-  - Facilidad de implementación.
-  - Escalabilidad del sistema.
-
-- Explicación de la viabilidad operativa:
-  - Cómo el laboratorio usaría realmente el sistema.
-  - Beneficios para pacientes y personal.
-  - Cómo mejoraría los procesos actuales.
-
-- Explicación de la viabilidad económica:
-  - Relación costo-beneficio.
-  - Costos de mantenimiento.
-  - Reducción de procesos manuales.
-  - Ahorro de tiempo y recursos.
-
-- Relación entre:
-  - Problema identificado.
-  - Solución propuesta.
-  - Beneficios obtenidos.
-
+La plataforma optimiza la experiencia del usuario al facilitar el acceso a información clínica desde cualquier sitio, la programación de citas, el seguimiento mediante inteligencia artificial y la consulta de resultados. El estudio financiero que se llevó a cabo también muestra que los costos de desarrollo y operación son administrables para la primera versión del producto, particularmente teniendo en cuenta el efecto positivo en términos de organización, modernización y cuidado del paciente.
 ---
 
 ## 6.2 Conclusión del Caso de Negocio
+El desarrollo de la plataforma web para el laboratorio clínico es una solución innovadora y en sintonía con las exigencias contemporáneas de digitalización en el ámbito sanitario. La propuesta no solo unifica procedimientos que ahora son dispersos o manuales, sino que también optimiza de manera importante la experiencia del paciente a través de funciones inteligentes centradas en la accesibilidad, el entendimiento de los resultados y la orientación clínica básica. 
 
-En esta sección deben redactar una conclusión general sobre el proyecto y el impacto esperado de la solución.
+En última instancia, el análisis efectuado durante el caso de negocio posibilita determinar que el proyecto es factible desde un punto de vista técnico, operativo y económico en una primera fase de implementación. Los riesgos detectados tienen estrategias de mitigación definidas y los costos previstos son congruentes con el alcance del MVP creado. Asimismo, las pruebas de usabilidad y la estrategia de calidad propuesta mejoran la probabilidad de brindar una solución que sea escalable, intuitiva y funcional. 
 
-### ¿Qué debe incluir?
-
-- Resumen general del problema encontrado.
-- Resumen de la solución propuesta.
-- Beneficios principales del sistema.
-- Impacto esperado en:
-  - Pacientes.
-  - Personal del laboratorio.
-  - Procesos clínicos.
-
-- Conclusión sobre:
-  - Viabilidad del proyecto.
-  - Potencial de crecimiento.
-  - Valor agregado frente a otras plataformas.
-
-- Reflexión final sobre:
-  - Uso de IA.
-  - Transformación digital del laboratorio.
-  - Mejora de experiencia del usuario.
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/5705a994-8211-4cb6-9ef8-7ae03e4ec915" />
 
 ---
 
