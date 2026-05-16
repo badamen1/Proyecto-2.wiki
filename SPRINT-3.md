@@ -128,83 +128,10 @@ Deben explicar qué cambios realizaron o planean realizar después de las prueba
 
 # Seccion 3. Despliegue de la Aplicación
 
-En esta sección deben demostrar que la aplicación se encuentra desplegada y accesible desde internet.
+La solución propuesta para el laboratorio clínico fue concebida bajo un modelo on-premise, debido a que actualmente el laboratorio opera de manera local en la ciudad de Quibdó y maneja información clínica sensible que requiere un mayor control interno sobre la infraestructura y los datos almacenados. Por esta razón, el despliegue definitivo del sistema no se realizó completamente en una nube pública, ya que la operación real del laboratorio depende de recursos internos y condiciones específicas de conectividad y administración tecnológica propias de la institución.
 
----
+Sin embargo, con el objetivo de demostrar el funcionamiento general de la plataforma y permitir una mejor comprensión de la solución propuesta, se realizó un despliegue demostrativo utilizando información ficticia y entornos de prueba. Esta versión permite visualizar cómo funcionaría el sistema en un entorno productivo, incluyendo funcionalidades como consulta de resultados, agendamiento de citas y uso del chatbot inteligente, sin comprometer información real de pacientes ni procesos internos del laboratorio.
 
-## 3.1 Despliegue
-
-Aquí deben explicar dónde y cómo desplegaron la aplicación.
-
-### ¿Qué deben incluir?
-
-- Plataforma utilizada:
-  - Vercel.
-  - Render.
-  - Railway.
-  - AWS.
-  - Azure.
-  - Firebase.
-  - Otra.
-
-- Explicación del proceso:
-  - Frontend.
-  - Backend.
-  - Base de datos.
-  - Variables de entorno.
-
-- Tipo de despliegue:
-  - Manual.
-  - Automático (CI/CD).
-
----
-
-## 3.2 Accesibilidad
-
-Deben demostrar que la aplicación funciona públicamente.
-
-### ¿Qué deben incluir?
-
-- Link de la aplicación.
-- Capturas funcionando.
-- Evidencia de acceso desde distintos dispositivos.
-
----
-
-## 3.3 Documentación del Despliegue
-
-En esta sección deben documentar el proceso técnico de despliegue.
-
-### ¿Qué debe incluir?
-
-- Pasos realizados.
-- Configuración utilizada.
-- Servicios conectados.
-- Variables de entorno necesarias.
-- Problemas encontrados y soluciones.
-
----
-
-## 3.4 README y Wiki
-
-Finalmente deben actualizar la documentación principal del proyecto.
-
-### ¿Qué deben agregar?
-
-### En la Wiki
-
-- Link de la aplicación.
-- Manual de usuario.
-- Resultados de pruebas.
-- Viabilidad del proyecto.
-
-### En el README
-
-- Descripción del proyecto.
-- Tecnologías utilizadas.
-- Cómo ejecutar el proyecto.
-- Link desplegado.
-- Integrantes.
-- Evidencias importantes.
+Link pagina web: 
 
 ---
