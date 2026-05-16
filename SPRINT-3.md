@@ -4,8 +4,6 @@
 
 # Sección 6. Viabilidad del Proyecto
 
-En esta sección se debe analizar si la solución propuesta es viable desde el punto de vista técnico, operativo y económico. El objetivo es demostrar que el sistema puede desarrollarse, mantenerse y utilizarse de forma realista dentro del contexto del laboratorio clínico.
-
 ---
 
 ## 6.1 Análisis de Viabilidad
