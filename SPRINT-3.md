@@ -12,6 +12,7 @@ La factibilidad técnica del proyecto es alta, pues la solución que se propone 
 La propuesta es viable desde la perspectiva operativa, ya que trata directamente problemas reales detectados en el laboratorio clínico. Los pacientes, en la actualidad, obtienen resultados impresos, tienen escasa información acerca de los exámenes y no disponen de un canal digital único para comunicarse con el laboratorio. 
 
 La plataforma optimiza la experiencia del usuario al facilitar el acceso a información clínica desde cualquier sitio, la programación de citas, el seguimiento mediante inteligencia artificial y la consulta de resultados. El estudio financiero que se llevó a cabo también muestra que los costos de desarrollo y operación son administrables para la primera versión del producto, particularmente teniendo en cuenta el efecto positivo en términos de organización, modernización y cuidado del paciente.
+
 ---
 
 ## 1.2 Conclusión del Caso de Negocio
