@@ -132,6 +132,8 @@ La solución propuesta para el laboratorio clínico fue concebida bajo un modelo
 
 Sin embargo, con el objetivo de demostrar el funcionamiento general de la plataforma y permitir una mejor comprensión de la solución propuesta, se realizó un despliegue demostrativo utilizando información ficticia y entornos de prueba. Esta versión permite visualizar cómo funcionaría el sistema en un entorno productivo, incluyendo funcionalidades como consulta de resultados, agendamiento de citas y uso del chatbot inteligente, sin comprometer información real de pacientes ni procesos internos del laboratorio.
 
+Demo: 
+
 Link pagina web: 
 
 ---
