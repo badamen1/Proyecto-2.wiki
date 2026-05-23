@@ -26,6 +26,8 @@ En última instancia, el análisis efectuado durante el caso de negocio posibili
 # Sección 2. Resultados de Pruebas de Usabilidad
 
 ---
+https://youtu.be/4mAYhZZTHJk
+
 
 ## 2.1 Ejecución de las Pruebas
 
@@ -33,26 +35,15 @@ Aquí deben explicar cómo realizaron las pruebas de usabilidad.
 
 ### ¿Qué deben incluir?
 
-- Número de participantes.
+- Número de participantes:1
 - Tipo de participantes:
   - Pacientes.
-  - Personal del laboratorio.
-  - Usuarios externos.
-
 - Lugar o medio donde realizaron las pruebas:
-  - Presencial.
   - Virtual.
 
 - Explicación breve del procedimiento:
-  - Qué tareas realizaron.
-  - Cómo interactuaron con el sistema.
-  - Qué instrucciones recibieron.
-
-- Evidencias:
-  - Fotografías.
-  - Capturas de pantalla.
-  - Videos.
-  - Formularios respondidos.
+  - Qué tareas realizaron: Realizar un flujo en el cual el usuario queria reclamar un examen de un resultado
+  - Cómo interactuaron con el sistema: se le dio un control total al usuario
 
 ---
 
