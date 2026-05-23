@@ -25,99 +25,17 @@ En última instancia, el análisis efectuado durante el caso de negocio posibili
 ---
 # Sección 2. Resultados de Pruebas de Usabilidad
 
----
 https://youtu.be/4mAYhZZTHJk
 
-
-## 2.1 Ejecución de las Pruebas
-
-Aquí deben explicar cómo realizaron las pruebas de usabilidad.
-
-### ¿Qué deben incluir?
-
-- Número de participantes:1
-- Tipo de participantes:
-  - Pacientes.
-- Lugar o medio donde realizaron las pruebas:
-  - Virtual.
-
-- Explicación breve del procedimiento:
-  - Qué tareas realizaron: Realizar un flujo en el cual el usuario queria reclamar un examen de un resultado
-  - Cómo interactuaron con el sistema: se le dio un control total al usuario
-
 ---
 
-## 2.2 Tareas Ejecutadas
-
-Deben mostrar las tareas que los usuarios realizaron durante la prueba.
-
-### Ejemplos
-
-- Iniciar sesión.
-- Buscar un examen.
-- Consultar resultados.
-- Descargar PDF.
-- Usar el chatbot.
-- Agendar cita.
-- Entender resultados clínicos.
-
----
-
-## 2.3 Resultados Obtenidos
-
-En esta sección deben mostrar la información recopilada durante las pruebas.
-
-### ¿Qué deben incluir?
-
-- Tiempo promedio por tarea.
-- Tasa de éxito.
-- Número de errores.
-- Dificultades encontradas.
-- Comentarios de los usuarios.
-- Nivel de satisfacción.
-
----
-
-## 2.4 Análisis de Resultados
-
-Aquí deben interpretar la información obtenida en las pruebas.
-
-### ¿Qué deben analizar?
-
-- Qué funcionalidades fueron fáciles de usar.
-- Qué partes generaron confusión.
-- Qué tareas tomaron más tiempo.
-- Qué comentarios se repitieron entre usuarios.
-- Qué aspectos de la interfaz deben mejorar.
-
----
-
-## 2.5 Mejoras Aplicadas o Planeadas
-
-Deben explicar qué cambios realizaron o planean realizar después de las pruebas.
-
-### ¿Qué deben incluir?
-
-- Ajustes realizados en:
-  - Diseño.
-  - Navegación.
-  - Textos.
-  - Colores.
-  - Flujo de usuario.
-
-- Mejoras pendientes:
-  - Historias de usuario futuras.
-  - Posible Sprint 4.
-
----
-
-# Seccion 8. Manual de Usuario
+# Seccion 3. Manual de Usuario
 <img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/87baf519-8d4c-4ec0-9586-357f5a1866e8" />
 
 
 ---
 
-# Seccion 3. Despliegue de la Aplicación
+# Seccion 4. Despliegue de la Aplicación
 
 La solución propuesta para el laboratorio clínico fue concebida bajo un modelo on-premise, debido a que actualmente el laboratorio opera de manera local en la ciudad de Quibdó y maneja información clínica sensible que requiere un mayor control interno sobre la infraestructura y los datos almacenados. Por esta razón, el despliegue definitivo del sistema no se realizó completamente en una nube pública, ya que la operación real del laboratorio depende de recursos internos y condiciones específicas de conectividad y administración tecnológica propias de la institución.
 
